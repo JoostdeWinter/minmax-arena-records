@@ -1,0 +1,141 @@
+{
+ "instance_id": "p97-n16-v1",
+ "problem_code": "P97",
+ "problem": "Consecutive rectangles in similar rectangles",
+ "parameters": {
+  "n": 16
+ },
+ "objective": "minimize",
+ "score_label": "container short side",
+ "my_value": "38.832975684",
+ "friedman": {
+  "value": "38.884444190447161385795804",
+  "url": "https://erich-friedman.github.io/packing/minrect/",
+  "arena_reference": {
+   "display": "38.884444190447161385795804",
+   "kind": "best",
+   "exact": "6√42",
+   "source": "Maurizio Morandi (June 2015), compiled by Erich Friedman. The exact short-side formula is quoted from the table, without a global optimality claim. The site uses an ordinary shelf starter.",
+   "url": "https://erich-friedman.github.io/packing/minrect/"
+  }
+ },
+ "arena": {
+  "holder": "Joost de Winter",
+  "recorded_at_utc": "2026-11-21T09:33:50.138Z",
+  "method": "ai",
+  "record_status": "ahead",
+  "url": "https://minmaxarena.com/en/problems/consecutive-rectangles-in-rectangle/p97-n16-v1",
+  "snapshot_utc": "2026-12-12T13:12:57.047Z"
+ },
+ "credit": {
+  "first_to_beat_reference": "Joost de Winter",
+  "first_to_beat_reference_at": "2026-11-11T21:25:30.245Z",
+  "previous_holder": "NUE_13",
+  "value_before_my_records": "38.8844442",
+  "own_step_relative": "1.33e-03",
+  "margin_over_reference_relative": "1.32e-03",
+  "kept": true
+ },
+ "answer": {
+  "placements": [
+   {
+    "quarter": 1,
+    "turn": "0",
+    "x": "11.500000000",
+    "y": "24.738351588"
+   },
+   {
+    "quarter": 0,
+    "turn": "0",
+    "x": "22.339068127",
+    "y": "15.729749398"
+   },
+   {
+    "quarter": 1,
+    "turn": "0",
+    "x": "19.500000000",
+    "y": "11.382079080"
+   },
+   {
+    "quarter": 1,
+    "turn": "0",
+    "x": "23.000000000",
+    "y": "12.051613144"
+   },
+   {
+    "quarter": 0,
+    "turn": "0",
+    "x": "14.060215334",
+    "y": "2.500000000"
+   },
+   {
+    "quarter": 1,
+    "turn": "0",
+    "x": "15.000000000",
+    "y": "9.017204381"
+   },
+   {
+    "quarter": 1,
+    "turn": "0",
+    "x": "21.500000000",
+    "y": "4.686738445"
+   },
+   {
+    "quarter": 0,
+    "turn": "0",
+    "x": "5.356272508",
+    "y": "4.000000000"
+   },
+   {
+    "quarter": 1,
+    "turn": "0",
+    "x": "16.500000000",
+    "y": "19.416487842"
+   },
+   {
+    "quarter": 1,
+    "turn": "0",
+    "x": "16.000000000",
+    "y": "32.137635049"
+   },
+   {
+    "quarter": 1,
+    "turn": "0",
+    "x": "5.500000000",
+    "y": "31.433692223"
+   },
+   {
+    "quarter": 1,
+    "turn": "0",
+    "x": "6.000000000",
+    "y": "16.034408762"
+   },
+   {
+    "quarter": 1,
+    "turn": "0",
+    "x": "31.500000000",
+    "y": "8.703942826"
+   },
+   {
+    "quarter": 1,
+    "turn": "0",
+    "x": "45.000000000",
+    "y": "9.373476889"
+   },
+   {
+    "quarter": 1,
+    "turn": "0",
+    "x": "44.500000000",
+    "y": "28.789964731"
+   },
+   {
+    "quarter": 1,
+    "turn": "0",
+    "x": "29.000000000",
+    "y": "28.120430668"
+   }
+  ],
+  "ratio": "1.339068127",
+  "side": "38.832975684"
+ }
+}

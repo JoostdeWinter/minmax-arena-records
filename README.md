@@ -1,0 +1,27 @@
+# Packing records of Joost de Winter
+
+Records on MinMax Arena (https://minmaxarena.com) that beat the reference tables, and entries credited to me
+on Erich Friedman's Packing Center, with full coordinates.
+
+- `packomania/` holds my Arena records that beat the Packomania tables of Eckard Specht. See `packomania/README.md`.
+- `friedman/` holds my Arena records that beat Erich Friedman's Packing Center. See `friedman/README.md`.
+- `friedman/credited/` holds the entries credited to me on the Packing Center itself, with checked coordinates.
+  See `friedman/credited/README.md`.
+
+## Credit
+
+These folders list packings to which I made a real contribution. The rule is applied from the record history on each Arena page.
+
+- A record is listed when I was the first to beat the reference (Packomania or Friedman) on the Arena,
+  or when my own step on the previous holder's value is at least 1e-6 (relative).
+- A record must also beat the reference itself by at least 1e-6 (relative).
+- Where another player was the first to beat the reference, the index names that player in the column
+  `first_to_beat_packomania` or `first_to_beat_friedman`, together with the previous holder.
+- Small refinements of another player's packing, or of the reference packing, are left out.
+- For the Packing Center entries, the index names the entry each one replaced and its finder.
+
+## Rebuilding
+
+- `python3 backup_packomania.py` rebuilds `packomania/` from the live Arena data and the live Packomania tables.
+- `python3 backup_friedman.py` rebuilds `friedman/` from the live Arena data.
+- `credits.py` holds the credit check used by both.

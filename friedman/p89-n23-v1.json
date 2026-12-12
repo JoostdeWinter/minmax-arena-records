@@ -1,0 +1,188 @@
+{
+ "instance_id": "p89-n23-v1",
+ "problem_code": "P89",
+ "problem": "Tans in a square",
+ "parameters": {
+  "n": 23,
+  "sides": 5
+ },
+ "objective": "minimize",
+ "score_label": "container square side",
+ "my_value": "3.457946212",
+ "friedman": {
+  "value": "3.45801",
+  "url": "https://erich-friedman.github.io/packing/taninsqu/",
+  "arena_reference": {
+   "display": "3.45801",
+   "kind": "best",
+   "range": {
+    "lower": "3.45801",
+    "upper": "3.45802",
+    "upperInclusive": false
+   },
+   "truncated": true,
+   "source": "Yanis Gomes (2026-10), compiled by Erich Friedman. Source value and precision checked 2026-11-11 at revision e9454e4fad13; optimality is unproved.",
+   "url": "https://erich-friedman.github.io/packing/taninsqu/"
+  }
+ },
+ "arena": {
+  "holder": "Joost de Winter",
+  "recorded_at_utc": "2026-11-17T05:55:21.091Z",
+  "method": "ai",
+  "record_status": "ahead",
+  "url": "https://minmaxarena.com/en/problems/tans-in-square/p89-n23-v1",
+  "snapshot_utc": "2026-12-12T13:12:59.305Z"
+ },
+ "credit": {
+  "first_to_beat_reference": "Joost de Winter",
+  "first_to_beat_reference_at": "2026-11-10T18:32:48.967Z",
+  "previous_holder": "今天",
+  "value_before_my_records": "3.457946559",
+  "own_step_relative": "1.00e-07",
+  "margin_over_reference_relative": "1.84e-05",
+  "kept": true
+ },
+ "answer": {
+  "placements": [
+   {
+    "quarter": 2,
+    "turn": "0.414118899",
+    "x": "0.204487503",
+    "y": "0.000033047"
+   },
+   {
+    "quarter": 1,
+    "turn": "-0.003477762",
+    "x": "0.564739419",
+    "y": "0.145596720"
+   },
+   {
+    "quarter": 1,
+    "turn": "0.000000000",
+    "x": "0.855405500",
+    "y": "0.144594500"
+   },
+   {
+    "quarter": 0,
+    "turn": "0.403813621",
+    "x": "0.412618544",
+    "y": "0.204455039"
+   },
+   {
+    "quarter": 2,
+    "turn": "-0.414213562",
+    "x": "0.000000001",
+    "y": "0.204553592"
+   },
+   {
+    "quarter": 3,
+    "turn": "0.000000000",
+    "x": "0.855405498",
+    "y": "0.144594500"
+   },
+   {
+    "quarter": 2,
+    "turn": "0.403813621",
+    "x": "0.405266537",
+    "y": "0.204586058"
+   },
+   {
+    "quarter": 0,
+    "turn": "0.403813621",
+    "x": "0.204455039",
+    "y": "0.412684638"
+   },
+   {
+    "quarter": 2,
+    "turn": "-0.008909666",
+    "x": "0.447899164",
+    "y": "0.368637169"
+   },
+   {
+    "quarter": 3,
+    "turn": "-0.405610960",
+    "x": "0.795534682",
+    "y": "0.290437078"
+   },
+   {
+    "quarter": 0,
+    "turn": "-0.407756703",
+    "x": "0.997740938",
+    "y": "0.497924116"
+   },
+   {
+    "quarter": 2,
+    "turn": "-0.405610960",
+    "x": "0.595214585",
+    "y": "0.499261639"
+   },
+   {
+    "quarter": 0,
+    "turn": "-0.008909666",
+    "x": "0.147147918",
+    "y": "0.558323352"
+   },
+   {
+    "quarter": 2,
+    "turn": "-0.008909666",
+    "x": "0.141995172",
+    "y": "0.563663082"
+   },
+   {
+    "quarter": 1,
+    "turn": "-0.405610960",
+    "x": "0.795534682",
+    "y": "0.707839280"
+   },
+   {
+    "quarter": 1,
+    "turn": "-0.008909666",
+    "x": "0.445615855",
+    "y": "0.657912774"
+   },
+   {
+    "quarter": 3,
+    "turn": "-0.008909666",
+    "x": "0.432687359",
+    "y": "0.645437004"
+   },
+   {
+    "quarter": 0,
+    "turn": "0.000000000",
+    "x": "0.144594500",
+    "y": "0.855405499"
+   },
+   {
+    "quarter": 0,
+    "turn": "0.000000000",
+    "x": "0.852670256",
+    "y": "0.855405498"
+   },
+   {
+    "quarter": 2,
+    "turn": "0.000000000",
+    "x": "0.563481256",
+    "y": "0.855405487"
+   },
+   {
+    "quarter": 2,
+    "turn": "0.000000000",
+    "x": "0.852670261",
+    "y": "0.855405500"
+   },
+   {
+    "quarter": 3,
+    "turn": "-0.400085540",
+    "x": "0.413930873",
+    "y": "0.795572558"
+   },
+   {
+    "quarter": 0,
+    "turn": "0.414213562",
+    "x": "0.204487502",
+    "y": "0.999999999"
+   }
+  ],
+  "radius": "0.289188998"
+ }
+}

@@ -1,0 +1,120 @@
+page,title,n,friedman_value,credited,value_of_coordinates,previous_entry,previous_found_by,page_url,file
+Linhex,L's in Hexagons,35,s = 6.89057+,October 2026,6.8867274124,s = 6.92820+,Joshua Wolk,https://erich-friedman.github.io/packing/Linhex/,friedman/credited/coordinates/Linhex-n35.json
+Linhex,L's in Hexagons,36,s = 6.92820+,October 2026,6.9282032308,s = 6.94257+,Joshua Wolk,https://erich-friedman.github.io/packing/Linhex/,friedman/credited/coordinates/Linhex-n36.json
+Linhex,L's in Hexagons,41,s = 7.41160+,October 2026,7.4003907002,s = 7.42062+,Joshua Wolk,https://erich-friedman.github.io/packing/Linhex/,friedman/credited/coordinates/Linhex-n41.json
+Linhex,L's in Hexagons,43,s = 7.52072+,October 2026,7.5206703065,s = 7.52563+,Joshua Wolk,https://erich-friedman.github.io/packing/Linhex/,friedman/credited/coordinates/Linhex-n43.json
+Linhex,L's in Hexagons,44,s = 7.61944+,October 2026,7.6188021541,s = 7.63619+,Yanis Gomes,https://erich-friedman.github.io/packing/Linhex/,friedman/credited/coordinates/Linhex-n44.json
+Linhex,L's in Hexagons,48,s = 8.00769+,October 2026,8.0060928338,s = 8.03755+,Joshua Wolk,https://erich-friedman.github.io/packing/Linhex/,friedman/credited/coordinates/Linhex-n48.json
+cirRcir,Circles in Circles,43,Σ r = 6.05624+,September 2026,6.0562431506,Σ r = 6.04710+,Jonathan Viquerat,https://erich-friedman.github.io/packing/cirRcir/,friedman/credited/coordinates/cirRcir-n43.json
+cirRcir,Circles in Circles,44,Σ r = 6.12350+,September 2026,6.1235061618,Σ r = 6.11393+,Jonathan Viquerat,https://erich-friedman.github.io/packing/cirRcir/,friedman/credited/coordinates/cirRcir-n44.json
+cirRcir,Circles in Circles,45,Σ r = 6.19274+,September 2026,6.1927437722,Σ r = 6.18800+,Jonathan Viquerat,https://erich-friedman.github.io/packing/cirRcir/,friedman/credited/coordinates/cirRcir-n45.json
+cirRcir,Circles in Circles,46,Σ r = 6.26312+,September 2026,6.2631288724,Σ r = 6.26015+,Jonathan Viquerat,https://erich-friedman.github.io/packing/cirRcir/,friedman/credited/coordinates/cirRcir-n46.json
+cirRcir,Circles in Circles,47,Σ r = 6.33444+,September 2026,6.3344411544,Σ r = 6.32779+,Jonathan Viquerat,https://erich-friedman.github.io/packing/cirRcir/,friedman/credited/coordinates/cirRcir-n47.json
+cirRcir,Circles in Circles,48,Σ r = 6.41139+,September 2026,6.4113911839,Σ r = 6.40862+,Jonathan Viquerat,https://erich-friedman.github.io/packing/cirRcir/,friedman/credited/coordinates/cirRcir-n48.json
+cirRcir,Circles in Circles,49,Σ r = 6.47480+,September 2026,6.4748032153,Σ r = 6.47331+,Jonathan Viquerat,https://erich-friedman.github.io/packing/cirRcir/,friedman/credited/coordinates/cirRcir-n49.json
+cirRell,Circles in Ellipses,43,Σ r = 6.05624+,September 2026,6.0562431506,,,https://erich-friedman.github.io/packing/cirRell/,friedman/credited/coordinates/cirRell-n43.json
+cirRell,Circles in Ellipses,48,Σ r = 6.41139+,September 2026,6.4113911839,,,https://erich-friedman.github.io/packing/cirRell/,friedman/credited/coordinates/cirRell-n48.json
+cirRpen,Circles in Pentagons,15,Σ r = 2.61271+,September 2026,2.6127140971,Σ s = 2.61251+,Jonathan Viquerat,https://erich-friedman.github.io/packing/cirRpen/,friedman/credited/coordinates/cirRpen-n15.json
+cirRpen,Circles in Pentagons,35,Σ r = 4.03575+,October 2026,4.0357528919,Σ r = 4.03520+,Richard Wang,https://erich-friedman.github.io/packing/cirRpen/,friedman/credited/coordinates/cirRpen-n35.json
+cirRpen,Circles in Pentagons,45,Σ r = 4.60620+,October 2026,4.6062083302,Σ r = 4.60529+,Jonathan Viquerat,https://erich-friedman.github.io/packing/cirRpen/,friedman/credited/coordinates/cirRpen-n45.json
+cirRpen,Circles in Pentagons,49,Σ r = 4.81492+,October 2026,4.8149227539,,,https://erich-friedman.github.io/packing/cirRpen/,friedman/credited/coordinates/cirRpen-n49.json
+cirRrec,Circles in Rectangles,39,Σ r = 3.25236+,October 2026,3.2523606264,Σ r = 3.25106+,Jean-René Denoual,https://erich-friedman.github.io/packing/cirRrec/,friedman/credited/coordinates/cirRrec-n39.json
+cirRrec,Circles in Rectangles,42,Σ r = 3.38312+,October 2026,3.3831220269,Σ r = 3.38296+,Aaden Abraham,https://erich-friedman.github.io/packing/cirRrec/,friedman/credited/coordinates/cirRrec-n42.json
+cirRsqu,Circles in Squares,42,Σ r = 3.38042+,October 2026,3.3804217475,Σ r = 3.37814+,Aaden Abraham,https://erich-friedman.github.io/packing/cirRsqu/,friedman/credited/coordinates/cirRsqu-n42.json
+cirRsqu,Circles in Squares,44,Σ r = 3.46604+,October 2026,3.4660435681,Σ r = 3.45667+,Aaden Abraham,https://erich-friedman.github.io/packing/cirRsqu/,friedman/credited/coordinates/cirRsqu-n44.json
+cirRsqu,Circles in Squares,45,Σ r = 3.50309+,October 2026,3.5030950551,Σ r = 3.50073+,Aaden Abraham,https://erich-friedman.github.io/packing/cirRsqu/,friedman/credited/coordinates/cirRsqu-n45.json
+cirRsqu,Circles in Squares,48,Σ r = 3.61646+,October 2026,3.6164650587,Σ r = 3.60174+,Aaden Abraham,https://erich-friedman.github.io/packing/cirRsqu/,friedman/credited/coordinates/cirRsqu-n48.json
+cirRsqu,Circles in Squares,50,Σ r = 3.69171+,October 2026,3.6917124007,Σ r = 3.67951+,Aaden Abraham,https://erich-friedman.github.io/packing/cirRsqu/,friedman/credited/coordinates/cirRsqu-n50.json
+cirRtri,Circles in Triangles,31,Σ r = 1.89482+,October 2026,1.8948254557,Σ r = 1.89241+,Jonathan Viquerat,https://erich-friedman.github.io/packing/cirRtri/,friedman/credited/coordinates/cirRtri-n31.json
+cirRtri,Circles in Triangles,33,Σ r = 1.95650+,October 2026,1.9565037950,Σ r = 1.95216+,Jonathan Viquerat,https://erich-friedman.github.io/packing/cirRtri/,friedman/credited/coordinates/cirRtri-n33.json
+cirRtri,Circles in Triangles,34,Σ r = 1.98837+,October 2026,1.9883752529,Σ r = 1.98416+,Jonathan Viquerat,https://erich-friedman.github.io/packing/cirRtri/,friedman/credited/coordinates/cirRtri-n34.json
+cirRtri,Circles in Triangles,36,Σ r = 2.06137+,October 2026,2.0613714231,Σ r = 2.04118+,Jonathan Viquerat,https://erich-friedman.github.io/packing/cirRtri/,friedman/credited/coordinates/cirRtri-n36.json
+cirRtri,Circles in Triangles,38,Σ r = 2.11045+,October 2026,2.1104588056,Σ r = 2.10378+,Jonathan Viquerat,https://erich-friedman.github.io/packing/cirRtri/,friedman/credited/coordinates/cirRtri-n38.json
+cirRtri,Circles in Triangles,40,Σ r = 2.16253+,October 2026,2.1625309514,Σ r = 2.16108+,Jonathan Viquerat,https://erich-friedman.github.io/packing/cirRtri/,friedman/credited/coordinates/cirRtri-n40.json
+cirRtri,Circles in Triangles,41,Σ r = 2.19047+,October 2026,2.1904724683,Σ r = 2.18698+,Jonathan Viquerat,https://erich-friedman.github.io/packing/cirRtri/,friedman/credited/coordinates/cirRtri-n41.json
+cirRtri,Circles in Triangles,43,Σ r = 2.24707+,October 2026,2.2470763960,Σ r = 2.24359+,Jonathan Viquerat,https://erich-friedman.github.io/packing/cirRtri/,friedman/credited/coordinates/cirRtri-n43.json
+cirRtri,Circles in Triangles,45,Σ r = 2.31194+,October 2026,2.3119484725,Σ r = 2.29195+,Jonathan Viquerat,https://erich-friedman.github.io/packing/cirRtri/,friedman/credited/coordinates/cirRtri-n45.json
+cirRtri,Circles in Triangles,46,Σ r = 2.33274+,October 2026,2.3327463140,Σ r = 2.32536+,Jonathan Viquerat,https://erich-friedman.github.io/packing/cirRtri/,friedman/credited/coordinates/cirRtri-n46.json
+cirRtri,Circles in Triangles,47,Σ r = 2.35619+,October 2026,2.3561953629,Σ r = 2.35365+,Jonathan Viquerat,https://erich-friedman.github.io/packing/cirRtri/,friedman/credited/coordinates/cirRtri-n47.json
+cirRtri,Circles in Triangles,48,Σ r = 2.37975+,October 2026,2.3797506815,Σ r = 2.36880+,Jonathan Viquerat,https://erich-friedman.github.io/packing/cirRtri/,friedman/credited/coordinates/cirRtri-n48.json
+cirRtri,Circles in Triangles,49,Σ r = 2.40336+,October 2026,2.4033617097,Σ r = 2.39864+,Jonathan Viquerat,https://erich-friedman.github.io/packing/cirRtri/,friedman/credited/coordinates/cirRtri-n49.json
+domincir,Dominoes in Circles,36,r = 5.17234+,October 2026,5.1723402048,r = 5.17416+,Joshua Wolk,https://erich-friedman.github.io/packing/domincir/,friedman/credited/coordinates/domincir-n36.json
+domincir,Dominoes in Circles,50,r = 6.06664+,October 2026,6.0665889266,r = 6.07141+,Joshua Wolk,https://erich-friedman.github.io/packing/domincir/,friedman/credited/coordinates/domincir-n50.json
+lincir,L's in Circles,31,r = 5.87632+,October 2026,5.8763296372,r = 5.90848+,Joshua Wolk,https://erich-friedman.github.io/packing/lincir/,friedman/credited/coordinates/lincir-n31.json
+octincir,Octagons in Circles,50,r = 9.79696+,October 2026,9.7969679440,r = 9.79711+,Yanis Gomes,https://erich-friedman.github.io/packing/octincir/,friedman/credited/coordinates/octincir-n50.json
+penRcir,Pentagons in Circles,30,Σ s = 6.73489+,October 2026,6.7348914783,,,https://erich-friedman.github.io/packing/penRcir/,friedman/credited/coordinates/penRcir-n30.json
+penRpen,Pentagons in Pentagons,17,Σ s = 3.82787+,October 2026,3.8278739976,Σ s = 3.82697+,Jonathan Viquerat,https://erich-friedman.github.io/packing/penRpen/,friedman/credited/coordinates/penRpen-n17.json
+penRpen,Pentagons in Pentagons,21,Σ s = 4.23476+,October 2026,4.2347662577,,,https://erich-friedman.github.io/packing/penRpen/,friedman/credited/coordinates/penRpen-n21.json
+penRpen,Pentagons in Pentagons,30,Σ s = 5.12855+,October 2026,5.1285542335,,,https://erich-friedman.github.io/packing/penRpen/,friedman/credited/coordinates/penRpen-n30.json
+penRtri,Pentagons in Triangles,17,Σ s = 1.86983+,October 2026,1.8698385838,Σ s = 1.86792+,Pedro Martins,https://erich-friedman.github.io/packing/penRtri/,friedman/credited/coordinates/penRtri-n17.json
+penincir,Pentagons in Circles,26,r = 4.29463+,September 2026,4.2946355821,,,https://erich-friedman.github.io/packing/penincir/,friedman/credited/coordinates/penincir-n26.json
+penincir,Pentagons in Circles,27,r = 4.35567+,September 2026,4.3556715041,,,https://erich-friedman.github.io/packing/penincir/,friedman/credited/coordinates/penincir-n27.json
+penincir,Pentagons in Circles,28,r = 4.46120+,September 2026,4.4612089092,,,https://erich-friedman.github.io/packing/penincir/,friedman/credited/coordinates/penincir-n28.json
+penincir,Pentagons in Circles,29,r = 4.52357+,September 2026,4.5235730472,,,https://erich-friedman.github.io/packing/penincir/,friedman/credited/coordinates/penincir-n29.json
+penincir,Pentagons in Circles,32,r = 4.74404+,September 2026,4.7440465351,,,https://erich-friedman.github.io/packing/penincir/,friedman/credited/coordinates/penincir-n32.json
+penincir,Pentagons in Circles,33,r = 4.80575+,September 2026,4.8057560792,,,https://erich-friedman.github.io/packing/penincir/,friedman/credited/coordinates/penincir-n33.json
+penincir,Pentagons in Circles,35,r = 4.92490+,September 2026,4.9249070744,,,https://erich-friedman.github.io/packing/penincir/,friedman/credited/coordinates/penincir-n35.json
+penintri,Pentagons in Triangles,38,s = 13.81858+,September 2026,13.8185801527,s = 13.81891+,Joshua Wolk,https://erich-friedman.github.io/packing/penintri/,friedman/credited/coordinates/penintri-n38.json
+squRcir,Squares in Circles,29,Σ s = 8.88274+,September 2026,8.8827449672,,,https://erich-friedman.github.io/packing/squRcir/,friedman/credited/coordinates/squRcir-n29.json
+squRcir,Squares in Circles,32,Σ s = 9.36414+,October 2026,9.3641452131,,,https://erich-friedman.github.io/packing/squRcir/,friedman/credited/coordinates/squRcir-n32.json
+squRcir,Squares in Circles,36,Σ s = 9.95627+,October 2026,9.9562762274,,,https://erich-friedman.github.io/packing/squRcir/,friedman/credited/coordinates/squRcir-n36.json
+squRcir,Squares in Circles,37,Σ s = 10.10867+,October 2026,10.1086796179,,,https://erich-friedman.github.io/packing/squRcir/,friedman/credited/coordinates/squRcir-n37.json
+squRcir,Squares in Circles,38,Σ s = 10.25796+,October 2026,10.2579644681,,,https://erich-friedman.github.io/packing/squRcir/,friedman/credited/coordinates/squRcir-n38.json
+squRcir,Squares in Circles,39,Σ s = 10.40462+,October 2026,10.4046259712,,,https://erich-friedman.github.io/packing/squRcir/,friedman/credited/coordinates/squRcir-n39.json
+squRcir,Squares in Circles,40,Σ s = 10.55117+,October 2026,10.5511701004,,,https://erich-friedman.github.io/packing/squRcir/,friedman/credited/coordinates/squRcir-n40.json
+squRcir,Squares in Circles,41,Σ s = 10.70337+,October 2026,10.7033751270,,,https://erich-friedman.github.io/packing/squRcir/,friedman/credited/coordinates/squRcir-n41.json
+squRcir,Squares in Circles,42,Σ s = 10.84206+,October 2026,10.8420684303,,,https://erich-friedman.github.io/packing/squRcir/,friedman/credited/coordinates/squRcir-n42.json
+squRcir,Squares in Circles,48,Σ s = 11.61753+,October 2026,11.6175388021,,,https://erich-friedman.github.io/packing/squRcir/,friedman/credited/coordinates/squRcir-n48.json
+squRpen,Squares in Pentagons,18,Σ s = 5.19698+,October 2026,5.1969800559,Σ s = 5.19478+,Jonathan Viquerat,https://erich-friedman.github.io/packing/squRpen/,friedman/credited/coordinates/squRpen-n18.json
+squRpen,Squares in Pentagons,19,Σ s = 5.34959+,October 2026,5.3495969592,Σ s = 5.33987+,Jonathan Viquerat,https://erich-friedman.github.io/packing/squRpen/,friedman/credited/coordinates/squRpen-n19.json
+squRtri,Squares in Triangles,22,Σ s = 2.87413+,October 2026,2.8741352356,Σ s = 2.86771+,Jonathan Viquerat,https://erich-friedman.github.io/packing/squRtri/,friedman/credited/coordinates/squRtri-n22.json
+squinhex,Squares in Hexagons,40,s = 4.30150+,September 2026,4.3015041965,s = 4.30171+,Aristotle Papowitz,https://erich-friedman.github.io/packing/squinhex/,friedman/credited/coordinates/squinhex-n40.json
+tanincir,Tans in Circles,29,r = 2.27984+,October 2026,2.2798435346,r = 2.28265+,Maurizio Morandi,https://erich-friedman.github.io/packing/tanincir/,friedman/credited/coordinates/tanincir-n29.json
+tanincir,Tans in Circles,34,r = 2.47732+,October 2026,2.4773202129,r = 2.47752+,Yanis Gomes,https://erich-friedman.github.io/packing/tanincir/,friedman/credited/coordinates/tanincir-n34.json
+tanincir,Tans in Circles,47,r = 2.88442+,October 2026,2.8839747721,r = 2.88561+,Joshua Wolk,https://erich-friedman.github.io/packing/tanincir/,friedman/credited/coordinates/tanincir-n47.json
+tanincir,Tans in Circles,48,r = 2.91444+,October 2026,2.9144310595,r = 2.91760+,Joshua Wolk,https://erich-friedman.github.io/packing/tanincir/,friedman/credited/coordinates/tanincir-n48.json
+tanincir,Tans in Circles,49,r = 2.93949+,October 2026,2.9394979563,r = 2.95122+,Joshua Wolk,https://erich-friedman.github.io/packing/tanincir/,friedman/credited/coordinates/tanincir-n49.json
+tanincir,Tans in Circles,50,r = 2.97772+,October 2026,2.9709598135,r = 2.98977+,Yanis Gomes,https://erich-friedman.github.io/packing/tanincir/,friedman/credited/coordinates/tanincir-n50.json
+taninhex,Tans in Hexagons,20,s = 2.08094+,October 2026,2.0809436477,s = 2.08365+,Yanis Gomes,https://erich-friedman.github.io/packing/taninhex/,friedman/credited/coordinates/taninhex-n20.json
+taninhex,Tans in Hexagons,26,s = 2.35346+,October 2026,2.3534620361,s = 2.35408+,Yanis Gomes,https://erich-friedman.github.io/packing/taninhex/,friedman/credited/coordinates/taninhex-n26.json
+taninhex,Tans in Hexagons,28,s = 2.43743+,October 2026,2.4374305572,s = 2.43751+,Yanis Gomes,https://erich-friedman.github.io/packing/taninhex/,friedman/credited/coordinates/taninhex-n28.json
+taninhex,Tans in Hexagons,29,s = 2.48544+,October 2026,2.4854398709,s = 2.48595+,Joshua Wolk,https://erich-friedman.github.io/packing/taninhex/,friedman/credited/coordinates/taninhex-n29.json
+taninhex,Tans in Hexagons,33,s = 2.64864+,October 2026,2.6486458041,s = 2.64906+,Joshua Wolk,https://erich-friedman.github.io/packing/taninhex/,friedman/credited/coordinates/taninhex-n33.json
+taninhex,Tans in Hexagons,34,s = 2.68968+,October 2026,2.6896608782,s = 2.69033+,Joshua Wolk,https://erich-friedman.github.io/packing/taninhex/,friedman/credited/coordinates/taninhex-n34.json
+taninhex,Tans in Hexagons,43,s = 2.99840+,October 2026,2.9984088576,s = 3.00310+,Yanis Gomes,https://erich-friedman.github.io/packing/taninhex/,friedman/credited/coordinates/taninhex-n43.json
+taninhex,Tans in Hexagons,47,s = 3.13224+,October 2026,3.1322417095,s = 3.13845+,Yanis Gomes,https://erich-friedman.github.io/packing/taninhex/,friedman/credited/coordinates/taninhex-n47.json
+taninhex,Tans in Hexagons,48,s = 3.17173+,October 2026,3.1717314609,s = 3.17520+,Yanis Gomes,https://erich-friedman.github.io/packing/taninhex/,friedman/credited/coordinates/taninhex-n48.json
+taninsqu,Tans in Squares,30,s = 3.91421+,October 2026,3.9142135624,s = 3.95102+,Joshua Wolk,https://erich-friedman.github.io/packing/taninsqu/,friedman/credited/coordinates/taninsqu-n30.json
+triRcir,Triangles in Circles,22,Σ s = 11.44937+,October 2026,11.4493774778,Σ s = 11.44887+,Jonathan Viquerat,https://erich-friedman.github.io/packing/triRcir/,friedman/credited/coordinates/triRcir-n22.json
+triRcir,Triangles in Circles,24,Σ s = 12,September 2026,11.9999999999,Σ s = 11.98634+,Jonathan Viquerat,https://erich-friedman.github.io/packing/triRcir/,friedman/credited/coordinates/triRcir-n24.json
+triRcir,Triangles in Circles,25,Σ s = 12.26626+,October 2026,12.2662680723,,,https://erich-friedman.github.io/packing/triRcir/,friedman/credited/coordinates/triRcir-n25.json
+triRcir,Triangles in Circles,26,Σ s = 12.58697+,October 2026,12.5869701744,,,https://erich-friedman.github.io/packing/triRcir/,friedman/credited/coordinates/triRcir-n26.json
+triRcir,Triangles in Circles,27,Σ s = 12.82835+,October 2026,12.8283503670,,,https://erich-friedman.github.io/packing/triRcir/,friedman/credited/coordinates/triRcir-n27.json
+triRcir,Triangles in Circles,31,Σ s = 13.86560+,October 2026,13.8656065797,,,https://erich-friedman.github.io/packing/triRcir/,friedman/credited/coordinates/triRcir-n31.json
+triRcir,Triangles in Circles,36,Σ s = 15.05771+,October 2026,15.0577179246,,,https://erich-friedman.github.io/packing/triRcir/,friedman/credited/coordinates/triRcir-n36.json
+triRcir,Triangles in Circles,38,Σ s = 15.50947+,October 2026,15.5094800451,,,https://erich-friedman.github.io/packing/triRcir/,friedman/credited/coordinates/triRcir-n38.json
+triRcir,Triangles in Circles,39,Σ s = 15.74485+,October 2026,15.7448525254,,,https://erich-friedman.github.io/packing/triRcir/,friedman/credited/coordinates/triRcir-n39.json
+triRcir,Triangles in Circles,44,Σ s = 16.79364+,October 2026,16.7936467066,,,https://erich-friedman.github.io/packing/triRcir/,friedman/credited/coordinates/triRcir-n44.json
+triRcir,Triangles in Circles,45,Σ s = 17.02613+,October 2026,17.0261384773,,,https://erich-friedman.github.io/packing/triRcir/,friedman/credited/coordinates/triRcir-n45.json
+triRcir,Triangles in Circles,47,Σ s = 17.43024+,October 2026,17.4302440656,,,https://erich-friedman.github.io/packing/triRcir/,friedman/credited/coordinates/triRcir-n47.json
+triRpen,Triangles in Pentagons,12,Σ s = 6.31699+,October 2026,6.3169926415,Σ s = 6.31483+,Pedro Martins,https://erich-friedman.github.io/packing/triRpen/,friedman/credited/coordinates/triRpen-n12.json
+triRpen,Triangles in Pentagons,19,Σ s = 8.22207+,October 2026,8.2220715084,Σ s = 8.18204+,Pedro Martins,https://erich-friedman.github.io/packing/triRpen/,friedman/credited/coordinates/triRpen-n19.json
+triRpen,Triangles in Pentagons,24,Σ s = 9.27320+,October 2026,9.2732045917,,,https://erich-friedman.github.io/packing/triRpen/,friedman/credited/coordinates/triRpen-n24.json
+triRpen,Triangles in Pentagons,30,Σ s = 10.43887+,October 2026,10.4388723903,,,https://erich-friedman.github.io/packing/triRpen/,friedman/credited/coordinates/triRpen-n30.json
+triRpen,Triangles in Pentagons,35,Σ s = 11.32301+,October 2026,11.3230198864,,,https://erich-friedman.github.io/packing/triRpen/,friedman/credited/coordinates/triRpen-n35.json
+triRpen,Triangles in Pentagons,36,Σ s = 11.49407+,October 2026,11.4940718206,,,https://erich-friedman.github.io/packing/triRpen/,friedman/credited/coordinates/triRpen-n36.json
+triRpen,Triangles in Pentagons,40,Σ s = 12.19203+,October 2026,12.1920346738,,,https://erich-friedman.github.io/packing/triRpen/,friedman/credited/coordinates/triRpen-n40.json
+triRpen,Triangles in Pentagons,45,Σ s = 12.98616+,October 2026,12.9861623398,,,https://erich-friedman.github.io/packing/triRpen/,friedman/credited/coordinates/triRpen-n45.json
+triRpen,Triangles in Pentagons,47,Σ s = 13.25878+,October 2026,13.2587881809,,,https://erich-friedman.github.io/packing/triRpen/,friedman/credited/coordinates/triRpen-n47.json
+triRpen,Triangles in Pentagons,48,Σ s = 13.36774+,October 2026,13.3677458606,,,https://erich-friedman.github.io/packing/triRpen/,friedman/credited/coordinates/triRpen-n48.json
+triRsqu,Triangles in Squares,22,Σ s = 6.72926+,October 2026,6.7292656113,,,https://erich-friedman.github.io/packing/triRsqu/,friedman/credited/coordinates/triRsqu-n22.json
+triRsqu,Triangles in Squares,25,Σ s = 7.18489+,October 2026,7.1848935689,,,https://erich-friedman.github.io/packing/triRsqu/,friedman/credited/coordinates/triRsqu-n25.json
+triRsqu,Triangles in Squares,27,Σ s = 7.48522+,October 2026,7.4852229650,,,https://erich-friedman.github.io/packing/triRsqu/,friedman/credited/coordinates/triRsqu-n27.json
+triRsqu,Triangles in Squares,28,Σ s = 7.65030+,October 2026,7.6503023111,,,https://erich-friedman.github.io/packing/triRsqu/,friedman/credited/coordinates/triRsqu-n28.json
+triRsqu,Triangles in Squares,38,Σ s = 8.97512+,October 2026,8.9751263093,,,https://erich-friedman.github.io/packing/triRsqu/,friedman/credited/coordinates/triRsqu-n38.json
+triRsqu,Triangles in Squares,40,Σ s = 9.22224+,October 2026,9.2222402098,,,https://erich-friedman.github.io/packing/triRsqu/,friedman/credited/coordinates/triRsqu-n40.json
+triRsqu,Triangles in Squares,41,Σ s = 9.34186+,October 2026,9.3418685929,,,https://erich-friedman.github.io/packing/triRsqu/,friedman/credited/coordinates/triRsqu-n41.json
+triRsqu,Triangles in Squares,42,Σ s = 9.46685+,October 2026,9.4668583013,,,https://erich-friedman.github.io/packing/triRsqu/,friedman/credited/coordinates/triRsqu-n42.json
+triincir,Triangles in Circles,47,r = 2.74862+,September 2026,2.7486210385,r = 2.75037+,Thomas Schadt,https://erich-friedman.github.io/packing/triincir/,friedman/credited/coordinates/triincir-n47.json
+triinhex,Triangles in Hexagons,40,s = 2.71128+,September 2026,2.7112823516,s = 2.71131+,Jake Loyd,https://erich-friedman.github.io/packing/triinhex/,friedman/credited/coordinates/triinhex-n40.json
+triintri,Triangles in Triangles,46,s = 6.99802+,September 2026,6.9980262532,s = 6.99837+,Maurizio Morandi,https://erich-friedman.github.io/packing/triintri/,friedman/credited/coordinates/triintri-n46.json

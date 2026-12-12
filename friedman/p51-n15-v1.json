@@ -1,0 +1,104 @@
+{
+ "instance_id": "p51-n15-v1",
+ "problem_code": "P51",
+ "problem": "Lighting a unit square",
+ "parameters": {
+  "n": 15
+ },
+ "objective": "maximize",
+ "score_label": "minimum intensity",
+ "my_value": "115.163545",
+ "friedman": {
+  "value": "115.159",
+  "url": "https://erich-friedman.github.io/packing/lightsqu/",
+  "arena_reference": {
+   "display": "115.159",
+   "kind": "best",
+   "truncated": true,
+   "source": "Mishari Alhussain (September 2026), compiled by Erich Friedman, checked 2026-09-18. The interval follows the source's three-decimal truncated precision; optimality is open.",
+   "url": "https://erich-friedman.github.io/packing/lightsqu/"
+  }
+ },
+ "arena": {
+  "holder": "Joost de Winter",
+  "recorded_at_utc": "2026-12-08T21:17:09.449Z",
+  "method": "ai",
+  "record_status": "ahead",
+  "url": "https://minmaxarena.com/en/problems/lights-in-a-square/p51-n15-v1",
+  "snapshot_utc": "2026-12-12T13:12:50.335Z"
+ },
+ "credit": {
+  "first_to_beat_reference": "今天",
+  "first_to_beat_reference_at": "2026-09-18T00:24:38.943Z",
+  "previous_holder": "joegun",
+  "value_before_my_records": "115.159581",
+  "own_step_relative": "3.44e-05",
+  "margin_over_reference_relative": "3.95e-05",
+  "kept": true
+ },
+ "answer": {
+  "intensity": "115.163545",
+  "lights": [
+   [
+    "0.371017653",
+    "0.968867155"
+   ],
+   [
+    "0.05791083",
+    "0.649529326"
+   ],
+   [
+    "0.679754062",
+    "0.500000007"
+   ],
+   [
+    "0.081001575",
+    "0.925157016"
+   ],
+   [
+    "0.371017586",
+    "0.031133138"
+   ],
+   [
+    "0.91774725",
+    "0.07385566"
+   ],
+   [
+    "0.937550885",
+    "0.650677113"
+   ],
+   [
+    "0.937550745",
+    "0.349322761"
+   ],
+   [
+    "0.081001579",
+    "0.074842979"
+   ],
+   [
+    "0.391097371",
+    "0.350941228"
+   ],
+   [
+    "0.657639643",
+    "0.90411899"
+   ],
+   [
+    "0.917747281",
+    "0.926144305"
+   ],
+   [
+    "0.057911111",
+    "0.35047055"
+   ],
+   [
+    "0.65763954",
+    "0.09588095"
+   ],
+   [
+    "0.391097185",
+    "0.649059238"
+   ]
+  ]
+ }
+}

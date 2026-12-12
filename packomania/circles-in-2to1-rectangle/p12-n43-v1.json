@@ -1,0 +1,228 @@
+{
+ "instance_id": "p12-n43-v1",
+ "problem_code": "P12",
+ "problem": "Equal-circle packing in a 2:1 rectangle",
+ "family": "Equal circles in a 2:1 rectangle",
+ "parameters": {
+  "n": 43
+ },
+ "objective": "maximize",
+ "score_label": "common radius",
+ "my_value": "0.111128851",
+ "packomania": {
+  "value_in_arena_units": "0.111127536806771415133434209994",
+  "table_value": "0.055563768403385707566717104997",
+  "table_column": "radius (1 x 0.5 rectangle), doubled",
+  "url": "https://www.packomania.com/crc_500/crc.html",
+  "table_last_update": "24-Jun-2013",
+  "arena_reference": {
+   "display": "0.111127536806771415133434209994",
+   "kind": "best",
+   "range": {
+    "lower": "0.111127536806771415133434209993",
+    "upper": "0.111127536806771415133434209995"
+   },
+   "precision": "rounded",
+   "publishedDisplay": "0.055563768403385707566717104997",
+   "publishedMetric": "the radius in Packomania's 1 × 0.5 rectangle table (this problem's rectangle is that one doubled, and so is the radius)",
+   "source": "Packomania's crc table, compiled by Eckard Specht, keeps the best known packings of equal circles in a 1 × 0.5 rectangle; this problem's 2 × 1 rectangle is that one doubled, so the radius is twice the table's. The table cites David W. Cantrell (2010-08-02) for this row. It does not mark this row proved",
+   "url": "https://www.packomania.com/crc_500/crc.html"
+  }
+ },
+ "gain": "0.000001314193228584866565790006",
+ "relative_gain": "1.183e-05",
+ "arena": {
+  "holder": "Joost de Winter",
+  "recorded_at_utc": "2026-11-20T09:38:55.661Z",
+  "method": "ai",
+  "record_status": "ahead",
+  "url": "https://minmaxarena.com/en/problems/circles-in-rectangle/p12-n43-v1",
+  "snapshot_utc": "2026-12-12T13:11:41.799Z"
+ },
+ "credit": {
+  "first_to_beat_reference": "Joost de Winter",
+  "first_to_beat_reference_at": "2026-10-27T04:58:43.406Z",
+  "previous_holder": "NUE_13",
+  "value_before_my_records": "0.111127536",
+  "own_step_relative": "1.18e-05",
+  "margin_over_reference_relative": "1.18e-05",
+  "kept": true
+ },
+ "answer": {
+  "centers": [
+   [
+    "0.333246102",
+    "0.119029040"
+   ],
+   [
+    "0.555363353",
+    "0.111128851"
+   ],
+   [
+    "0.777621056",
+    "0.111128852"
+   ],
+   [
+    "0.999878758",
+    "0.111128851"
+   ],
+   [
+    "1.222136461",
+    "0.111128851"
+   ],
+   [
+    "1.444394163",
+    "0.111128851"
+   ],
+   [
+    "1.666632656",
+    "0.114050899"
+   ],
+   [
+    "1.888871149",
+    "0.111128851"
+   ],
+   [
+    "0.111128851",
+    "0.111128851"
+   ],
+   [
+    "0.444515346",
+    "0.311428732"
+   ],
+   [
+    "0.666638421",
+    "0.303694013"
+   ],
+   [
+    "0.888896123",
+    "0.303694011"
+   ],
+   [
+    "1.111153826",
+    "0.303694012"
+   ],
+   [
+    "1.333411528",
+    "0.303694011"
+   ],
+   [
+    "1.555650022",
+    "0.306616060"
+   ],
+   [
+    "1.780282468",
+    "0.305054058"
+   ],
+   [
+    "0.111128851",
+    "0.503747410"
+   ],
+   [
+    "0.333386495",
+    "0.503909549"
+   ],
+   [
+    "0.555644256",
+    "0.503909516"
+   ],
+   [
+    "0.777767333",
+    "0.496174863"
+   ],
+   [
+    "1.000025035",
+    "0.496174863"
+   ],
+   [
+    "1.222282738",
+    "0.496174863"
+   ],
+   [
+    "1.444405816",
+    "0.503909510"
+   ],
+   [
+    "1.666613454",
+    "0.499192287"
+   ],
+   [
+    "1.888871147",
+    "0.498979265"
+   ],
+   [
+    "0.222117429",
+    "0.696309346"
+   ],
+   [
+    "1.555592500",
+    "0.696356947"
+   ],
+   [
+    "1.777926781",
+    "0.691566478"
+   ],
+   [
+    "1.111153888",
+    "0.688655680"
+   ],
+   [
+    "0.666773107",
+    "0.696390333"
+   ],
+   [
+    "1.333276966",
+    "0.696390328"
+   ],
+   [
+    "0.888896184",
+    "0.688655680"
+   ],
+   [
+    "0.444515404",
+    "0.696390332"
+   ],
+   [
+    "0.111128851",
+    "0.888871082"
+   ],
+   [
+    "1.888871149",
+    "0.884153688"
+   ],
+   [
+    "1.444405815",
+    "0.888871148"
+   ],
+   [
+    "1.000025036",
+    "0.881136496"
+   ],
+   [
+    "0.555644255",
+    "0.888871149"
+   ],
+   [
+    "0.333386553",
+    "0.888871149"
+   ],
+   [
+    "0.777901959",
+    "0.888871149"
+   ],
+   [
+    "1.222148113",
+    "0.888871149"
+   ],
+   [
+    "1.666663517",
+    "0.888871149"
+   ],
+   [
+    "0.215345710",
+    "0.307438130"
+   ]
+  ],
+  "radius": "0.111128851"
+ }
+}
