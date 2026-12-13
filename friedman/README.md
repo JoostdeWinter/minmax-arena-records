@@ -2,12 +2,13 @@
 
 MinMax Arena records held by Joost de Winter that are better than the value on Erich Friedman's Packing Center.
 
-- Arena data: snapshot of 2026-12-12T13:13:00.148Z (UTC).
-- Records: 4.
-- Written on 2026-12-12.
+- Arena data: snapshot of 2026-12-13T13:13:22.077Z (UTC).
+- Records: 5.
+- Written on 2026-12-13.
 
 | Problem | n | My value | Friedman | First to beat Friedman | Recorded (UTC) |
 |---|---:|---:|---:|---|---|
+| [Consecutive L shapes in a square](https://minmaxarena.com/en/problems/consecutive-ells-in-square/p96-n11-v1) | 11 | 40.970020954 | [40.97498](https://erich-friedman.github.io/packing/conLinsqu/) | Joost de Winter | 2026-12-13 |
 | [Consecutive rectangles in similar rectangles](https://minmaxarena.com/en/problems/consecutive-rectangles-in-rectangle/p97-n16-v1) | 16 | 38.832975684 | [38.884444190447161385795804](https://erich-friedman.github.io/packing/minrect/) | Joost de Winter | 2026-11-21 |
 | [Lighting a unit square](https://minmaxarena.com/en/problems/lights-in-a-square/p51-n15-v1) | 15 | 115.163545 | [115.159](https://erich-friedman.github.io/packing/lightsqu/) | 今天 | 2026-12-08 |
 | [Tans in a square](https://minmaxarena.com/en/problems/tans-in-square/p89-n23-v1) | 23 | 3.457946212 | [3.45801](https://erich-friedman.github.io/packing/taninsqu/) | Joost de Winter | 2026-11-17 |
@@ -19,4 +20,5 @@ MinMax Arena records held by Joost de Winter that are better than the value on E
 - Each JSON file holds the answer as submitted to the Arena (the construction), the Friedman value and the time of recording.
 - The column First to beat Friedman names the player who first beat the Friedman value on the Arena.
 - A record is left out when it beats Friedman by less than 0.000001 (relative), or when another player first beat Friedman and my own step over the previous holder is below 0.000001.
+- Where Friedman's page changed after the Arena stored its reference, the table gives the value and address of his current page (`LIVE_REFERENCE` in the script).
 - `python3 backup_friedman.py` in the folder above rebuilds this folder from the live data.

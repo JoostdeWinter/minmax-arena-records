@@ -1,0 +1,109 @@
+{
+ "instance_id": "p96-n11-v1",
+ "problem_code": "P96",
+ "problem": "Consecutive L shapes in a square",
+ "parameters": {
+  "n": 11
+ },
+ "objective": "minimize",
+ "score_label": "the square's side",
+ "my_value": "40.970020954",
+ "friedman": {
+  "value": "40.97498",
+  "url": "https://erich-friedman.github.io/packing/conLinsqu/",
+  "arena_reference": {
+   "display": "41",
+   "kind": "best",
+   "source": "Patrick Hamlyn (2004), compiled by Erich Friedman. The integer side is a construction value, not a global optimality claim. The site uses an ordinary shelf starter.",
+   "url": "https://erich-friedman.github.io/packing/clinsqu/"
+  }
+ },
+ "arena": {
+  "holder": "Joost de Winter",
+  "recorded_at_utc": "2026-12-13T13:01:52.861Z",
+  "method": "ai",
+  "record_status": "ahead",
+  "url": "https://minmaxarena.com/en/problems/consecutive-ells-in-square/p96-n11-v1",
+  "snapshot_utc": "2026-12-13T13:13:18.315Z"
+ },
+ "credit": {
+  "first_to_beat_reference": "Joost de Winter",
+  "first_to_beat_reference_at": "2026-12-13T13:01:52.861Z",
+  "previous_holder": "Ada Folio & Andre N. Pan Arabica Systems",
+  "value_before_my_records": "40.974980432",
+  "own_step_relative": "1.21e-04",
+  "margin_over_reference_relative": "1.21e-04",
+  "kept": true
+ },
+ "answer": {
+  "placements": [
+   {
+    "quarter": 1,
+    "turn": "-0.951666139",
+    "x": "14.913490143",
+    "y": "12.054968388"
+   },
+   {
+    "quarter": 3,
+    "turn": "0",
+    "x": "25.000000001",
+    "y": "33.970020954"
+   },
+   {
+    "quarter": 1,
+    "turn": "0.952044271",
+    "x": "26.345631012",
+    "y": "7.983007561"
+   },
+   {
+    "quarter": 0,
+    "turn": "0",
+    "x": "26",
+    "y": "4"
+   },
+   {
+    "quarter": 3,
+    "turn": "0",
+    "x": "23.000000001",
+    "y": "35.970020954"
+   },
+   {
+    "quarter": 1,
+    "turn": "0.993065274",
+    "x": "34.918198064",
+    "y": "34.928412996"
+   },
+   {
+    "quarter": 3,
+    "turn": "0.995044943",
+    "x": "33.970107314",
+    "y": "27.934855012"
+   },
+   {
+    "quarter": 0,
+    "turn": "-0.899465355",
+    "x": "18.991913305",
+    "y": "22.499602462"
+   },
+   {
+    "quarter": 3,
+    "turn": "0",
+    "x": "9",
+    "y": "31.969962613"
+   },
+   {
+    "quarter": 1,
+    "turn": "0.952044272",
+    "x": "30.491042175",
+    "y": "10.782827934"
+   },
+   {
+    "quarter": 0,
+    "turn": "0",
+    "x": "11",
+    "y": "11"
+   }
+  ],
+  "side": "40.970020954"
+ }
+}

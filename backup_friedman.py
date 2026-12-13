@@ -23,6 +23,11 @@ HOLDER = sys.argv[1] if len(sys.argv) > 1 else 'Joost de Winter'
 HERE = os.path.dirname(os.path.abspath(__file__))
 OUT = os.path.join(HERE, 'friedman')
 ARENA = 'https://minmaxarena.com'
+# Friedman pages that changed after the Arena stored its reference:
+# instance id -> (value on his current page, address of that page)
+LIVE_REFERENCE = {
+    'p96-n11-v1': ('40.97498', 'https://erich-friedman.github.io/packing/conLinsqu/'),
+}
 
 
 def fetch(url):
@@ -53,7 +58,8 @@ def main():
                 continue
             arena_url = f"{ARENA}/en/problems/{problem['slug']}/{inst['instanceId']}"
             value = Decimal(inst['scoreDisplay'])
-            ref_value = Decimal(re.search(r'-?[0-9.]+', reference.get('display') or '0').group(0))
+            ref_display, ref_url = LIVE_REFERENCE.get(inst['instanceId'], (reference.get('display'), reference.get('url')))
+            ref_value = Decimal(re.search(r'-?[0-9.]+', ref_display or '0').group(0))
             info = credit(arena_url, HOLDER, value, ref_value, inst['objective'] == 'maximize')
             if info is None or not info['kept']:
                 excluded.append((inst['instanceId'], info))
@@ -62,7 +68,7 @@ def main():
                 'instance_id': inst['instanceId'], 'problem_code': problem['code'], 'problem': problem.get('titleEn'),
                 'parameters': inst.get('parameters'), 'objective': inst['objective'], 'score_label': problem.get('scoreLabelEn'),
                 'my_value': inst['scoreDisplay'],
-                'friedman': {'value': reference.get('display'), 'url': reference.get('url'), 'arena_reference': reference},
+                'friedman': {'value': ref_display, 'url': ref_url, 'arena_reference': reference},
                 'arena': {'holder': holder, 'recorded_at_utc': inst.get('recordedAt'), 'method': inst.get('method'),
                           'record_status': inst.get('recordStatus'), 'url': arena_url, 'snapshot_utc': data.get('generatedAt')},
                 'credit': info,
@@ -73,11 +79,11 @@ def main():
                 json.dump(record, handle, indent=1, ensure_ascii=False)
             index.append({
                 'problem': problem.get('titleEn'), 'n': (inst.get('parameters') or {}).get('n'), 'instance_id': inst['instanceId'],
-                'objective': inst['objective'], 'my_value': inst['scoreDisplay'], 'friedman_value': reference.get('display'),
+                'objective': inst['objective'], 'my_value': inst['scoreDisplay'], 'friedman_value': ref_display,
                 'recorded_at_utc': inst.get('recordedAt'), 'method': inst.get('method'),
                 'first_to_beat_friedman': info['first_to_beat_reference'], 'previous_holder': info['previous_holder'],
                 'own_step_relative': info['own_step_relative'], 'arena_url': arena_url,
-                'friedman_url': reference.get('url'), 'file': 'friedman/' + name,
+                'friedman_url': ref_url, 'file': 'friedman/' + name,
             })
     index.sort(key=lambda r: (r['problem'], r['n'] or 0))
     if index:
@@ -102,6 +108,7 @@ def main():
         '- Each JSON file holds the answer as submitted to the Arena (the construction), the Friedman value and the time of recording.',
         '- The column First to beat Friedman names the player who first beat the Friedman value on the Arena.',
         f'- A record is left out when it beats Friedman by less than {MIN_STEP} (relative), or when another player first beat Friedman and my own step over the previous holder is below {MIN_STEP}.',
+        "- Where Friedman's page changed after the Arena stored its reference, the table gives the value and address of his current page (`LIVE_REFERENCE` in the script).",
         '- `python3 backup_friedman.py` in the folder above rebuilds this folder from the live data.', '',
     ]
     with open(os.path.join(OUT, 'README.md'), 'w', encoding='utf-8') as handle:
