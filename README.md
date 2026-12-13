@@ -25,3 +25,7 @@ These folders list packings to which I made a real contribution. The rule is app
 - `python3 backup_packomania.py` rebuilds `packomania/` from the live Arena data and the live Packomania tables.
 - `python3 backup_friedman.py` rebuilds `friedman/` from the live Arena data.
 - `credits.py` holds the credit check used by both.
+
+## Licence
+
+All files are released under the MIT licence (see `LICENSE`).
