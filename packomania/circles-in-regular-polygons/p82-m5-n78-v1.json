@@ -15,7 +15,7 @@
   "table_value": "0.088753888691",
   "table_column": "radius",
   "url": "https://www.packomania.com/cpt/cpt.html",
-  "table_last_update": "06-Mar-2023",
+  "table_last_update": "14-Mar-2026",
   "arena_reference": {
    "display": "0.088753888691",
    "kind": "best",
@@ -35,7 +35,7 @@
   "method": "ai",
   "record_status": "ahead",
   "url": "https://minmaxarena.com/en/problems/circles-in-regular-polygons/p82-m5-n78-v1",
-  "snapshot_utc": "2026-12-12T13:12:38.766Z"
+  "snapshot_utc": "2026-12-14T19:14:33.931Z"
  },
  "credit": {
   "first_to_beat_reference": "Joost de Winter",
