@@ -1,0 +1,224 @@
+{
+ "instance_id": "p91-n29-v1",
+ "problem_code": "P91",
+ "problem": "L's in a square",
+ "parameters": {
+  "n": 29,
+  "sides": 5
+ },
+ "objective": "minimize",
+ "score_label": "container square side",
+ "my_value": "9.914213599",
+ "friedman": {
+  "value": "9.93198",
+  "url": "https://erich-friedman.github.io/packing/linsqu/",
+  "arena_reference": {
+   "display": "9.93198",
+   "kind": "best",
+   "range": {
+    "lower": "9.93198",
+    "upper": "9.93199",
+    "upperInclusive": false
+   },
+   "truncated": true,
+   "source": "Compiled by Erich Friedman; Found by Yanis Gomes in October 2026. Source expression: s = 27/4+9√2/4 = 9.93198+.",
+   "url": "https://erich-friedman.github.io/packing/linsqu/"
+  }
+ },
+ "arena": {
+  "holder": "Joost de Winter",
+  "recorded_at_utc": "2026-12-14T21:59:49.589Z",
+  "method": "ai",
+  "record_status": "ahead",
+  "url": "https://minmaxarena.com/en/problems/ells-in-square/p91-n29-v1",
+  "snapshot_utc": "2026-12-14T22:06:26.580Z"
+ },
+ "credit": {
+  "first_to_beat_reference": "Joost de Winter",
+  "first_to_beat_reference_at": "2026-12-14T21:59:49.589Z",
+  "previous_holder": "zzzcy",
+  "value_before_my_records": "9.931980534",
+  "own_step_relative": "1.79e-03",
+  "margin_over_reference_relative": "1.79e-03",
+  "kept": true
+ },
+ "answer": {
+  "placements": [
+   {
+    "quarter": 0,
+    "turn": "0.000000000",
+    "x": "0.100865287",
+    "y": "0.100865287"
+   },
+   {
+    "quarter": 0,
+    "turn": "0.000000000",
+    "x": "0.302595862",
+    "y": "0.100865287"
+   },
+   {
+    "quarter": 2,
+    "turn": "0.000000000",
+    "x": "0.403461149",
+    "y": "0.100865287"
+   },
+   {
+    "quarter": 0,
+    "turn": "0.000000000",
+    "x": "0.605191724",
+    "y": "0.100865287"
+   },
+   {
+    "quarter": 3,
+    "turn": "0.000000000",
+    "x": "0.201730575",
+    "y": "0.201730575"
+   },
+   {
+    "quarter": 3,
+    "turn": "0.000000000",
+    "x": "0.100865287",
+    "y": "0.302595862"
+   },
+   {
+    "quarter": 1,
+    "turn": "0.000000000",
+    "x": "0.403461149",
+    "y": "0.302595862"
+   },
+   {
+    "quarter": 1,
+    "turn": "0.000000000",
+    "x": "0.302595862",
+    "y": "0.403461149"
+   },
+   {
+    "quarter": 0,
+    "turn": "0.000000000",
+    "x": "0.100865287",
+    "y": "0.504326437"
+   },
+   {
+    "quarter": 2,
+    "turn": "0.000000000",
+    "x": "0.201730575",
+    "y": "0.504326437"
+   },
+   {
+    "quarter": 0,
+    "turn": "0.000000000",
+    "x": "0.100865287",
+    "y": "0.706057012"
+   },
+   {
+    "quarter": 2,
+    "turn": "0.000000000",
+    "x": "0.899134713",
+    "y": "0.899134713"
+   },
+   {
+    "quarter": 2,
+    "turn": "0.000000000",
+    "x": "0.697404138",
+    "y": "0.899134713"
+   },
+   {
+    "quarter": 0,
+    "turn": "0.000000000",
+    "x": "0.596538851",
+    "y": "0.899134713"
+   },
+   {
+    "quarter": 2,
+    "turn": "0.000000000",
+    "x": "0.394808276",
+    "y": "0.899134713"
+   },
+   {
+    "quarter": 1,
+    "turn": "0.000000000",
+    "x": "0.798269425",
+    "y": "0.798269425"
+   },
+   {
+    "quarter": 1,
+    "turn": "0.000000000",
+    "x": "0.899134713",
+    "y": "0.697404138"
+   },
+   {
+    "quarter": 2,
+    "turn": "0.000000000",
+    "x": "0.596538851",
+    "y": "0.697404138"
+   },
+   {
+    "quarter": 0,
+    "turn": "0.000000000",
+    "x": "0.798269425",
+    "y": "0.596538851"
+   },
+   {
+    "quarter": 1,
+    "turn": "0.000000000",
+    "x": "0.899134713",
+    "y": "0.495673563"
+   },
+   {
+    "quarter": 2,
+    "turn": "0.000000000",
+    "x": "0.899134713",
+    "y": "0.293942988"
+   },
+   {
+    "quarter": 2,
+    "turn": "0.414213562",
+    "x": "0.855870344",
+    "y": "0.071322529"
+   },
+   {
+    "quarter": 1,
+    "turn": "0.414213562",
+    "x": "0.724412529",
+    "y": "0.225154828"
+   },
+   {
+    "quarter": 3,
+    "turn": "0.414213562",
+    "x": "0.653090000",
+    "y": "0.296477356"
+   },
+   {
+    "quarter": 1,
+    "turn": "0.414213562",
+    "x": "0.560877586",
+    "y": "0.489555057"
+   },
+   {
+    "quarter": 3,
+    "turn": "0.414213562",
+    "x": "0.489555057",
+    "y": "0.560877586"
+   },
+   {
+    "quarter": 1,
+    "turn": "0.414213562",
+    "x": "0.346910000",
+    "y": "0.703522644"
+   },
+   {
+    "quarter": 3,
+    "turn": "0.414213562",
+    "x": "0.275587471",
+    "y": "0.774845172"
+   },
+   {
+    "quarter": 0,
+    "turn": "0.414213562",
+    "x": "0.142645057",
+    "y": "0.927192873"
+   }
+  ],
+  "radius": "0.100865287"
+ }
+}
