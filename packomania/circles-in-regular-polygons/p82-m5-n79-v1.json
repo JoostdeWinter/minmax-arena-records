@@ -11,8 +11,8 @@
  "score_label": "circle radius",
  "my_value": "0.08815596",
  "packomania": {
-  "value_in_arena_units": "0.088155608032",
-  "table_value": "0.088155608032",
+  "value_in_arena_units": "0.088155736079",
+  "table_value": "0.088155736079",
   "table_column": "radius",
   "url": "https://www.packomania.com/cpt/cpt.html",
   "table_last_update": "14-Dec-2026",
@@ -27,23 +27,23 @@
    "url": "https://github.com/Hashirama1337s/moki-julio-circle-packing/blob/94083ac11d9d4b5cd44ceed28b2b19b96cf6d78c/certificates/cpt.zip"
   }
  },
- "gain": "3.51968E-7",
- "relative_gain": "3.993e-06",
+ "gain": "2.23921E-7",
+ "relative_gain": "2.540e-06",
  "arena": {
   "holder": "Joost de Winter",
   "recorded_at_utc": "2026-12-09T05:29:57.638Z",
   "method": "ai",
   "record_status": "ahead",
   "url": "https://minmaxarena.com/en/problems/circles-in-regular-polygons/p82-m5-n79-v1",
-  "snapshot_utc": "2026-12-14T20:13:52.325Z"
+  "snapshot_utc": "2026-12-14T21:10:49.272Z"
  },
  "credit": {
-  "first_to_beat_reference": "zzzcy",
-  "first_to_beat_reference_at": "2026-11-19T05:18:22.633Z",
+  "first_to_beat_reference": "Joost de Winter",
+  "first_to_beat_reference_at": "2026-12-09T05:29:57.638Z",
   "previous_holder": "zzzcy",
   "value_before_my_records": "0.088155735",
   "own_step_relative": "2.55e-06",
-  "margin_over_reference_relative": "3.99e-06",
+  "margin_over_reference_relative": "2.54e-06",
   "kept": true
  },
  "answer": {
