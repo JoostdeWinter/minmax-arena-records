@@ -12,10 +12,16 @@
   "value": "40.97498",
   "url": "https://erich-friedman.github.io/packing/conLinsqu/",
   "arena_reference": {
-   "display": "41",
+   "display": "40.97498",
    "kind": "best",
-   "source": "Patrick Hamlyn (2004), compiled by Erich Friedman. The integer side is a construction value, not a global optimality claim. The site uses an ordinary shelf starter.",
-   "url": "https://erich-friedman.github.io/packing/clinsqu/"
+   "range": {
+    "lower": "40.97498",
+    "upper": "40.97499",
+    "upperInclusive": false
+   },
+   "truncated": true,
+   "source": "Ada Folio & Andre N. (2026-12), compiled by Erich Friedman. The published side length is truncated to five decimal places.",
+   "url": "https://erich-friedman.github.io/packing/conLinsqu/"
   }
  },
  "arena": {
@@ -24,7 +30,7 @@
   "method": "ai",
   "record_status": "ahead",
   "url": "https://minmaxarena.com/en/problems/consecutive-ells-in-square/p96-n11-v1",
-  "snapshot_utc": "2026-12-13T13:13:18.315Z"
+  "snapshot_utc": "2026-12-14T16:24:33.703Z"
  },
  "credit": {
   "first_to_beat_reference": "Joost de Winter",

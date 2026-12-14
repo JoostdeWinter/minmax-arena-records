@@ -2,16 +2,15 @@
 
 MinMax Arena records held by Joost de Winter that are better than the value in the Packomania tables of Eckard Specht.
 
-- Arena data: snapshot of 2026-12-12T13:12:38.766Z (UTC).
-- Records: 175, recorded on the Arena between 2026-10-27 and 2026-12-12.
-- Written on 2026-12-12.
+- Arena data: snapshot of 2026-12-14T16:24:02.964Z (UTC).
+- Records: 179, recorded on the Arena between 2026-10-27 and 2026-12-14.
+- Written on 2026-12-14.
 
 | Family | Shape | Records | Packomania table, last update |
 |---|---|---:|---|
 | Equal circles in a 2:1 rectangle |  | 18 | [crc](https://www.packomania.com/crc_500/crc.html), 24-Jun-2013 |
-| Circles of radius 1, 2, ..., n in a square |  | 32 | [csqn](https://www.packomania.com/csqn/csqn.html), 10-Sep-2026 |
-| Circles of radius 1, 2, ..., n in a circle |  | 115 | [ccin](https://www.packomania.com/ccin/ccin.html), 10-Sep-2026 |
-| Equal circles in a regular pentagon, hexagon or octagon | hexagon | 6 | [chx](https://www.packomania.com/chx/chx.html), 18-Dec-2020 |
+| Circles of radius 1, 2, ..., n in a square |  | 36 | [csqn](https://www.packomania.com/csqn/csqn.html), 10-Sep-2026 |
+| Circles of radius 1, 2, ..., n in a circle |  | 121 | [ccin](https://www.packomania.com/ccin/ccin.html), 10-Sep-2026 |
 | Equal circles in a regular pentagon, hexagon or octagon | pentagon | 4 | [cpt](https://www.packomania.com/cpt/cpt.html), 06-Mar-2023 |
 
 ## Files

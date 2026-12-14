@@ -2,9 +2,9 @@
 
 MinMax Arena records held by Joost de Winter that are better than the value on Erich Friedman's Packing Center.
 
-- Arena data: snapshot of 2026-12-13T13:13:22.077Z (UTC).
+- Arena data: snapshot of 2026-12-14T16:24:42.137Z (UTC).
 - Records: 5.
-- Written on 2026-12-13.
+- Written on 2026-12-14.
 
 | Problem | n | My value | Friedman | First to beat Friedman | Recorded (UTC) |
 |---|---:|---:|---:|---|---|
