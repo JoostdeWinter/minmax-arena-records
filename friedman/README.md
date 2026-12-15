@@ -2,14 +2,15 @@
 
 MinMax Arena records held by Joost de Winter that are better than the value on Erich Friedman's Packing Center.
 
-- Arena data: snapshot of 2026-12-14T22:06:26.580Z (UTC).
-- Records: 8.
-- Written on 2026-12-14.
+- Arena data: snapshot of 2026-12-15T07:29:56.931Z (UTC).
+- Records: 9.
+- Written on 2026-12-15.
 
 | Problem | n | My value | Friedman | First to beat Friedman | Recorded (UTC) |
 |---|---:|---:|---:|---|---|
 | [Consecutive L shapes in a square](https://minmaxarena.com/en/problems/consecutive-ells-in-square/p96-n11-v1) | 11 | 40.970020954 | [40.97498](https://erich-friedman.github.io/packing/conLinsqu/) | Joost de Winter | 2026-12-13 |
 | [Consecutive rectangles in similar rectangles](https://minmaxarena.com/en/problems/consecutive-rectangles-in-rectangle/p97-n16-v1) | 16 | 38.832975684 | [38.884444190447161385795804](https://erich-friedman.github.io/packing/minrect/) | Joost de Winter | 2026-11-21 |
+| [Dominoes in a square](https://minmaxarena.com/en/problems/dominoes-in-square/p90-n27-v1) | 27 | 7.950474017 | [7.95092](https://erich-friedman.github.io/packing/dominsqu/) | Joost de Winter | 2026-12-15 |
 | [L's in a square](https://minmaxarena.com/en/problems/ells-in-square/p91-n28-v1) | 28 | 9.792633543 | [9.79450](https://erich-friedman.github.io/packing/linsqu/) | Joost de Winter | 2026-12-14 |
 | [L's in a square](https://minmaxarena.com/en/problems/ells-in-square/p91-n29-v1) | 29 | 9.914213599 | [9.93198](https://erich-friedman.github.io/packing/linsqu/) | Joost de Winter | 2026-12-14 |
 | [L's in a square](https://minmaxarena.com/en/problems/ells-in-square/p91-n35-v1) | 35 | 10.828427199 | [10.8639610306789277196075992589405](https://erich-friedman.github.io/packing/linsqu/) | Joost de Winter | 2026-12-14 |
