@@ -1,0 +1,163 @@
+{
+ "instance_id": "p96-n20-v1",
+ "problem_code": "P96",
+ "problem": "Consecutive L shapes in a square",
+ "parameters": {
+  "n": 20
+ },
+ "objective": "minimize",
+ "score_label": "the square's side",
+ "my_value": "94.717989438",
+ "friedman": {
+  "value": "95",
+  "url": "https://erich-friedman.github.io/packing/conLinsqu/",
+  "arena_reference": {
+   "display": "95",
+   "kind": "best",
+   "source": "Maurizio Morandi (2015), compiled by Erich Friedman. The integer side is a construction value, not a global optimality claim. The site uses an ordinary shelf starter.",
+   "url": "https://erich-friedman.github.io/packing/conLinsqu/"
+  }
+ },
+ "arena": {
+  "holder": "Joost de Winter",
+  "recorded_at_utc": "2026-12-15T22:28:09.181Z",
+  "method": "ai",
+  "record_status": "ahead",
+  "url": "https://minmaxarena.com/en/problems/consecutive-ells-in-square/p96-n20-v1",
+  "snapshot_utc": "2026-12-15T22:40:48.313Z"
+ },
+ "credit": {
+  "first_to_beat_reference": "T.A.",
+  "first_to_beat_reference_at": "2026-12-14T03:04:56.018Z",
+  "previous_holder": "T.A.",
+  "value_before_my_records": "94.718470607",
+  "own_step_relative": "5.08e-06",
+  "margin_over_reference_relative": "2.97e-03",
+  "kept": true
+ },
+ "answer": {
+  "placements": [
+   {
+    "quarter": 2,
+    "turn": "-0.012700349",
+    "x": "48.375751449",
+    "y": "63.700638520"
+   },
+   {
+    "quarter": 0,
+    "turn": "-0.013610773",
+    "x": "56.718670583",
+    "y": "45.272070230"
+   },
+   {
+    "quarter": 0,
+    "turn": "0.009242553",
+    "x": "54.623193752",
+    "y": "42.625740251"
+   },
+   {
+    "quarter": 0,
+    "turn": "-0.017200635",
+    "x": "54.671097894",
+    "y": "51.462057415"
+   },
+   {
+    "quarter": 2,
+    "turn": "0.975245545",
+    "x": "55.817686509",
+    "y": "60.570858496"
+   },
+   {
+    "quarter": 2,
+    "turn": "-0.990116996",
+    "x": "61.788831132",
+    "y": "59.491198864"
+   },
+   {
+    "quarter": 1,
+    "turn": "0.975245545",
+    "x": "43.684573131",
+    "y": "55.411287048"
+   },
+   {
+    "quarter": 0,
+    "turn": "0.009224205",
+    "x": "43.527472387",
+    "y": "47.420286097"
+   },
+   {
+    "quarter": 1,
+    "turn": "1.000000000",
+    "x": "57.717989417",
+    "y": "85.717937159"
+   },
+   {
+    "quarter": 3,
+    "turn": "0.991242409",
+    "x": "57.630030044",
+    "y": "75.636206555"
+   },
+   {
+    "quarter": 1,
+    "turn": "0.975245545",
+    "x": "24.293191337",
+    "y": "51.896145626"
+   },
+   {
+    "quarter": 3,
+    "turn": "0.975245545",
+    "x": "12.296960176",
+    "y": "52.196874629"
+   },
+   {
+    "quarter": 0,
+    "turn": "0.004966042",
+    "x": "80.719271844",
+    "y": "66.588875032"
+   },
+   {
+    "quarter": 2,
+    "turn": "0.000000000",
+    "x": "80.717989438",
+    "y": "80.717989363"
+   },
+   {
+    "quarter": 3,
+    "turn": "-0.003373897",
+    "x": "15.173783684",
+    "y": "79.498127310"
+   },
+   {
+    "quarter": 0,
+    "turn": "0.975245545",
+    "x": "31.537850038",
+    "y": "78.723014556"
+   },
+   {
+    "quarter": 0,
+    "turn": "0.001090577",
+    "x": "76.546569129",
+    "y": "17.195852898"
+   },
+   {
+    "quarter": 2,
+    "turn": "0.000000000",
+    "x": "76.717989438",
+    "y": "35.460402309"
+   },
+   {
+    "quarter": 3,
+    "turn": "-0.981720207",
+    "x": "39.993533468",
+    "y": "20.350489960"
+   },
+   {
+    "quarter": 0,
+    "turn": "0.000000000",
+    "x": "20.000000000",
+    "y": "20.000000000"
+   }
+  ],
+  "side": "94.717989438"
+ }
+}
