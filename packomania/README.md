@@ -2,9 +2,9 @@
 
 MinMax Arena records held by Joost de Winter that are better than the value in the Packomania tables of Eckard Specht.
 
-- Arena data: snapshot of 2026-12-15T22:43:12.700Z (UTC).
+- Arena data: snapshot of 2026-12-15T23:51:45.483Z (UTC).
 - Records: 198, recorded on the Arena between 2026-10-27 and 2026-12-15.
-- Written on 2026-12-15.
+- Written on 2026-12-16.
 
 | Family | Shape | Records | Packomania table, last update |
 |---|---|---:|---|
