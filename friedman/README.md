@@ -2,14 +2,16 @@
 
 MinMax Arena records held by Joost de Winter that are better than the value on Erich Friedman's Packing Center.
 
-- Arena data: snapshot of 2026-12-15T23:49:55.529Z (UTC).
-- Records: 10.
+- Arena data: snapshot of 2026-12-16T07:46:44.888Z (UTC).
+- Records: 12.
 - Written on 2026-12-16.
 
 | Problem | n | My value | Friedman | First to beat Friedman | Recorded (UTC) |
 |---|---:|---:|---:|---|---|
 | [Consecutive L shapes in a square](https://minmaxarena.com/en/problems/consecutive-ells-in-square/p96-n11-v1) | 11 | 40.970020954 | [40.97498](https://erich-friedman.github.io/packing/conLinsqu/) | Joost de Winter | 2026-12-13 |
 | [Consecutive L shapes in a square](https://minmaxarena.com/en/problems/consecutive-ells-in-square/p96-n20-v1) | 20 | 94.717989438 | [95](https://erich-friedman.github.io/packing/conLinsqu/) | T.A. | 2026-12-15 |
+| [Consecutive dominoes in a square](https://minmaxarena.com/en/problems/consecutive-dominoes-in-square/p95-n35-v1) | 35 | 173 | [174](https://erich-friedman.github.io/packing/domino/) | Joost de Winter | 2026-12-16 |
+| [Consecutive dominoes in a square](https://minmaxarena.com/en/problems/consecutive-dominoes-in-square/p95-n39-v1) | 39 | 203 | [204](https://erich-friedman.github.io/packing/domino/) | Joost de Winter | 2026-12-16 |
 | [Consecutive rectangles in similar rectangles](https://minmaxarena.com/en/problems/consecutive-rectangles-in-rectangle/p97-n16-v1) | 16 | 38.832975684 | [38.884444190447161385795804](https://erich-friedman.github.io/packing/minrect/) | Joost de Winter | 2026-11-21 |
 | [Dominoes in a square](https://minmaxarena.com/en/problems/dominoes-in-square/p90-n27-v1) | 27 | 7.950474017 | [7.95092](https://erich-friedman.github.io/packing/dominsqu/) | Joost de Winter | 2026-12-15 |
 | [L's in a square](https://minmaxarena.com/en/problems/ells-in-square/p91-n28-v1) | 28 | 9.792633543 | [9.79450](https://erich-friedman.github.io/packing/linsqu/) | Joost de Winter | 2026-12-14 |

@@ -1,0 +1,253 @@
+{
+ "instance_id": "p95-n35-v1",
+ "problem_code": "P95",
+ "problem": "Consecutive dominoes in a square",
+ "parameters": {
+  "n": 35
+ },
+ "objective": "minimize",
+ "score_label": "the square's side",
+ "my_value": "173",
+ "friedman": {
+  "value": "174",
+  "url": "https://erich-friedman.github.io/packing/domino/",
+  "arena_reference": {
+   "display": "174",
+   "kind": "best",
+   "source": "Compiled by Erich Friedman (Consecutive Dominoes in Squares); found by Matthew Sun (June 2026). The published value is cited without reconstructing its configuration; the starter is the site's ordinary shelf packing, not the external record.",
+   "url": "https://erich-friedman.github.io/packing/domino/"
+  }
+ },
+ "arena": {
+  "holder": "Joost de Winter",
+  "recorded_at_utc": "2026-12-16T07:16:27.637Z",
+  "method": "ai",
+  "record_status": "ahead",
+  "url": "https://minmaxarena.com/en/problems/consecutive-dominoes-in-square/p95-n35-v1",
+  "snapshot_utc": "2026-12-16T07:46:38.632Z"
+ },
+ "credit": {
+  "first_to_beat_reference": "Joost de Winter",
+  "first_to_beat_reference_at": "2026-12-16T07:16:27.637Z",
+  "previous_holder": "NUE's AI Chanllenge(GLM 5.3 Flash)",
+  "value_before_my_records": "186",
+  "own_step_relative": "7.51e-02",
+  "margin_over_reference_relative": "5.75e-03",
+  "kept": true
+ },
+ "answer": {
+  "dominoes": [
+   {
+    "rotated": false,
+    "turn": "0",
+    "x": "133",
+    "y": "86"
+   },
+   {
+    "rotated": true,
+    "turn": "0",
+    "x": "135",
+    "y": "85"
+   },
+   {
+    "rotated": false,
+    "turn": "0",
+    "x": "107",
+    "y": "10"
+   },
+   {
+    "rotated": true,
+    "turn": "0",
+    "x": "77",
+    "y": "31"
+   },
+   {
+    "rotated": false,
+    "turn": "0",
+    "x": "26",
+    "y": "80"
+   },
+   {
+    "rotated": false,
+    "turn": "0",
+    "x": "107",
+    "y": "13"
+   },
+   {
+    "rotated": false,
+    "turn": "0",
+    "x": "93",
+    "y": "10"
+   },
+   {
+    "rotated": false,
+    "turn": "0",
+    "x": "119",
+    "y": "11"
+   },
+   {
+    "rotated": true,
+    "turn": "0",
+    "x": "75",
+    "y": "43"
+   },
+   {
+    "rotated": false,
+    "turn": "0",
+    "x": "93",
+    "y": "0"
+   },
+   {
+    "rotated": false,
+    "turn": "0",
+    "x": "113",
+    "y": "0"
+   },
+   {
+    "rotated": false,
+    "turn": "0",
+    "x": "81",
+    "y": "31"
+   },
+   {
+    "rotated": false,
+    "turn": "0",
+    "x": "0",
+    "y": "80"
+   },
+   {
+    "rotated": false,
+    "turn": "0",
+    "x": "77",
+    "y": "17"
+   },
+   {
+    "rotated": false,
+    "turn": "0",
+    "x": "63",
+    "y": "0"
+   },
+   {
+    "rotated": false,
+    "turn": "0",
+    "x": "31",
+    "y": "0"
+   },
+   {
+    "rotated": true,
+    "turn": "0",
+    "x": "56",
+    "y": "139"
+   },
+   {
+    "rotated": false,
+    "turn": "0",
+    "x": "0",
+    "y": "62"
+   },
+   {
+    "rotated": false,
+    "turn": "0",
+    "x": "135",
+    "y": "0"
+   },
+   {
+    "rotated": false,
+    "turn": "0",
+    "x": "133",
+    "y": "89"
+   },
+   {
+    "rotated": true,
+    "turn": "0",
+    "x": "84",
+    "y": "43"
+   },
+   {
+    "rotated": false,
+    "turn": "0",
+    "x": "31",
+    "y": "39"
+   },
+   {
+    "rotated": false,
+    "turn": "0",
+    "x": "31",
+    "y": "16"
+   },
+   {
+    "rotated": false,
+    "turn": "0",
+    "x": "36",
+    "y": "61"
+   },
+   {
+    "rotated": false,
+    "turn": "0",
+    "x": "83",
+    "y": "85"
+   },
+   {
+    "rotated": true,
+    "turn": "0",
+    "x": "0",
+    "y": "93"
+   },
+   {
+    "rotated": true,
+    "turn": "0",
+    "x": "56",
+    "y": "85"
+   },
+   {
+    "rotated": false,
+    "turn": "0",
+    "x": "0",
+    "y": "145"
+   },
+   {
+    "rotated": false,
+    "turn": "0",
+    "x": "83",
+    "y": "110"
+   },
+   {
+    "rotated": true,
+    "turn": "0",
+    "x": "26",
+    "y": "85"
+   },
+   {
+    "rotated": true,
+    "turn": "0",
+    "x": "0",
+    "y": "0"
+   },
+   {
+    "rotated": true,
+    "turn": "0",
+    "x": "141",
+    "y": "109"
+   },
+   {
+    "rotated": true,
+    "turn": "0",
+    "x": "105",
+    "y": "19"
+   },
+   {
+    "rotated": false,
+    "turn": "0",
+    "x": "73",
+    "y": "139"
+   },
+   {
+    "rotated": true,
+    "turn": "0",
+    "x": "138",
+    "y": "19"
+   }
+  ],
+  "side": "173"
+ }
+}
