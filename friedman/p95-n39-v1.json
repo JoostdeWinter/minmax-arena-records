@@ -10,12 +10,12 @@
  "my_value": "203",
  "friedman": {
   "value": "204",
-  "url": "https://erich-friedman.github.io/packing/domino/",
+  "url": "https://erich-friedman.github.io/packing/condominsqu/",
   "arena_reference": {
    "display": "204",
    "kind": "best",
    "source": "Compiled by Erich Friedman (Consecutive Dominoes in Squares); found by Rowan Jones (October 2026). The published value is cited without reconstructing its configuration; the starter is the site's ordinary shelf packing, not the external record.",
-   "url": "https://erich-friedman.github.io/packing/domino/"
+   "url": "https://erich-friedman.github.io/packing/condominsqu/"
   }
  },
  "arena": {
@@ -24,7 +24,7 @@
   "method": "ai",
   "record_status": "ahead",
   "url": "https://minmaxarena.com/en/problems/consecutive-dominoes-in-square/p95-n39-v1",
-  "snapshot_utc": "2026-12-16T07:46:38.632Z"
+  "snapshot_utc": "2026-12-18T07:01:15.586Z"
  },
  "credit": {
   "first_to_beat_reference": "Joost de Winter",
