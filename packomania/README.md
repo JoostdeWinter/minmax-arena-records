@@ -2,15 +2,15 @@
 
 MinMax Arena records held by Joost de Winter that are better than the value in the Packomania tables of Eckard Specht.
 
-- Arena data: snapshot of 2026-12-16T07:47:50.522Z (UTC).
-- Records: 199, recorded on the Arena between 2026-10-27 and 2026-12-16.
-- Written on 2026-12-16.
+- Arena data: snapshot of 2026-12-18T14:20:18.825Z (UTC).
+- Records: 153, recorded on the Arena between 2026-10-27 and 2026-12-18.
+- Written on 2026-12-18.
 
 | Family | Shape | Records | Packomania table, last update |
 |---|---|---:|---|
 | Equal circles in a 2:1 rectangle |  | 19 | [crc](https://www.packomania.com/crc_500/crc.html), 24-Jun-2013 |
-| Circles of radius 1, 2, ..., n in a square |  | 44 | [csqn](https://www.packomania.com/csqn/csqn.html), 10-Sep-2026 |
-| Circles of radius 1, 2, ..., n in a circle |  | 136 | [ccin](https://www.packomania.com/ccin/ccin.html), 10-Sep-2026 |
+| Circles of radius 1, 2, ..., n in a square |  | 39 | [csqn](https://www.packomania.com/csqn/csqn.html), 10-Sep-2026 |
+| Circles of radius 1, 2, ..., n in a circle |  | 95 | [ccin](https://www.packomania.com/ccin/ccin.html), 10-Sep-2026 |
 
 ## Files
 
