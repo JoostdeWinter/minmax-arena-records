@@ -9,6 +9,8 @@ on Erich Friedman's Packing Center, with full coordinates.
   See `friedman/credited/README.md`.
 - `no-four-on-a-circle/` holds my Arena records for the no-four-on-a-circle problem that beat the published lower bounds
   of Ghosal et al. (2026), for the grids of size 20, 22, 28 and 29. See `no-four-on-a-circle/README.md`.
+- `l-trominoes-in-square/` holds exact packings of 28 and 43 L-trominoes in a square that are smaller than the values on
+  Friedman's Packing Center. The one for 28 is also my Arena record. See `l-trominoes-in-square/README.md`.
 
 ## Credit
 
@@ -28,6 +30,7 @@ These folders list packings to which I made a real contribution. The rule is app
 - `python3 backup_friedman.py` rebuilds `friedman/` from the live Arena data.
 - `credits.py` holds the credit check used by both.
 - `no-four-on-a-circle/` is a fixed folder with its own checker, `python3 no-four-on-a-circle/verify.py`.
+- `l-trominoes-in-square/` is a fixed folder with its own checks, `python3 controls.py` inside that folder.
 
 ## Licence
 

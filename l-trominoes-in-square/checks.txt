@@ -1,0 +1,15 @@
+PASS  28 L-trominoes, 84 unit cells, all contained
+PASS  3402 cell pairs from different pieces, 141 touching, 0 overlapping
+PASS  43 L-trominoes, 129 unit cells, all contained
+PASS  8127 cell pairs from different pieces, 258 touching, 0 overlapping
+PASS  (35 + 9 sqrt(2))/4 - (21/2 + sqrt(2)) = (5 sqrt(2) - 7)/4 > 0
+PASS  P91 n=28, radius 0.102377544, side 9.76776704078777275610362366184521871319749573207, rounded up 9.767767041
+PASS  all 84 cells contained, 3402 cross-piece cell pairs checked, 0 overlaps
+PASS  L28-exact.json rejected duplicate
+PASS  L28-exact.json rejected outside
+PASS  L43-exact.json rejected duplicate
+PASS  L43-exact.json rejected outside
+PASS  p91-n28-v1.json rejected duplicate
+PASS  p91-n28-v1.json rejected outside
+PASS  p91-n28-v1.json rejected tiny_overlap
+PASS  p91-n28-v1.json rejected excess_precision

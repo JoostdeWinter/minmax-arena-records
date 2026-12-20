@@ -2,7 +2,7 @@
 
 MinMax Arena records held by Joost de Winter that are better than the value on Erich Friedman's Packing Center.
 
-- Arena data: snapshot of 2026-12-20T08:31:22.952Z (UTC).
+- Arena data: snapshot of 2026-12-20T10:16:08.022Z (UTC).
 - Records: 11.
 - Written on 2026-12-20.
 
@@ -13,7 +13,7 @@ MinMax Arena records held by Joost de Winter that are better than the value on E
 | [Consecutive dominoes in a square](https://minmaxarena.com/en/problems/consecutive-dominoes-in-square/p95-n35-v1) | 35 | 173 | [174](https://erich-friedman.github.io/packing/condominsqu/) | Joost de Winter | 2026-12-16 |
 | [Consecutive dominoes in a square](https://minmaxarena.com/en/problems/consecutive-dominoes-in-square/p95-n39-v1) | 39 | 203 | [204](https://erich-friedman.github.io/packing/condominsqu/) | Joost de Winter | 2026-12-16 |
 | [Consecutive rectangles in similar rectangles](https://minmaxarena.com/en/problems/consecutive-rectangles-in-rectangle/p97-n16-v1) | 16 | 38.832975684 | [38.884444190447161385795804](https://erich-friedman.github.io/packing/minrect/) | Joost de Winter | 2026-11-21 |
-| [L's in a square](https://minmaxarena.com/en/problems/ells-in-square/p91-n28-v1) | 28 | 9.792633543 | [9.79450](https://erich-friedman.github.io/packing/linsqu/) | Joost de Winter | 2026-12-14 |
+| [L's in a square](https://minmaxarena.com/en/problems/ells-in-square/p91-n28-v1) | 28 | 9.767767041 | [9.79450](https://erich-friedman.github.io/packing/linsqu/) | Joost de Winter | 2026-12-20 |
 | [L's in a square](https://minmaxarena.com/en/problems/ells-in-square/p91-n29-v1) | 29 | 9.914213599 | [9.93198](https://erich-friedman.github.io/packing/linsqu/) | Joost de Winter | 2026-12-14 |
 | [L's in a square](https://minmaxarena.com/en/problems/ells-in-square/p91-n35-v1) | 35 | 10.828427199 | [10.8639610306789277196075992589405](https://erich-friedman.github.io/packing/linsqu/) | Joost de Winter | 2026-12-14 |
 | [Lighting a unit square](https://minmaxarena.com/en/problems/lights-in-a-square/p51-n15-v1) | 15 | 115.163545 | [115.159](https://erich-friedman.github.io/packing/lightsqu/) | 今天 | 2026-12-08 |
