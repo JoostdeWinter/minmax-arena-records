@@ -9,8 +9,9 @@ on Erich Friedman's Packing Center, with full coordinates.
   See `friedman/credited/README.md`.
 - `no-four-on-a-circle/` holds my Arena records for the no-four-on-a-circle problem that beat the published lower bounds
   of Ghosal et al. (2026) and IRSI, for the grids of size 20, 22, 25, 27, 28, 29 and 30. See `no-four-on-a-circle/README.md`.
-- `l-trominoes-in-square/` holds exact packings of 28 and 43 L-trominoes in a square that are smaller than the values on
-  Friedman's Packing Center. The one for 28 is also my Arena record. See `l-trominoes-in-square/README.md`.
+- `l-trominoes-in-square/` holds exact packings of 28, 29, 35 and 43 L-trominoes in a square that are smaller than the
+  values on Friedman's Packing Center, and 20 packings for 51 to 100 pieces, beyond the end of his table. Those for 28, 29
+  and 35 match my Arena records. See `l-trominoes-in-square/README.md`.
 
 ## Credit
 
@@ -30,7 +31,8 @@ These folders list packings to which I made a real contribution. The rule is app
 - `python3 backup_friedman.py` rebuilds `friedman/` from the live Arena data.
 - `credits.py` holds the credit check used by both.
 - `no-four-on-a-circle/` is a fixed folder with its own checker, `python3 no-four-on-a-circle/verify.py`.
-- `l-trominoes-in-square/` is a fixed folder with its own checks, `python3 controls.py` inside that folder.
+- `l-trominoes-in-square/` is a fixed folder with its own checks, `python3 controls.py` inside that folder and
+  `python3 verify.py` inside its subfolder `to-100/`.
 
 ## Licence
 

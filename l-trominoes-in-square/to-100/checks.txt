@@ -1,0 +1,25 @@
+ 28    3402 pairs   PASS
+ 29    3654 pairs   PASS
+ 35    5355 pairs   PASS
+ 43    8127 pairs   PASS
+ 51   11475 pairs   PASS
+ 57   14364 pairs   PASS
+ 58   14877 pairs   PASS
+ 59   15399 pairs   PASS
+ 66   19305 pairs   PASS
+ 67   19899 pairs   PASS
+ 68   20502 pairs   PASS
+ 69   21114 pairs   PASS
+ 76   25650 pairs   PASS
+ 77   26334 pairs   PASS
+ 78   27027 pairs   PASS
+ 79   27729 pairs   PASS
+ 86   32895 pairs   PASS
+ 87   33669 pairs   PASS
+ 88   34452 pairs   PASS
+ 89   35244 pairs   PASS
+ 97   41904 pairs   PASS
+ 98   42777 pairs   PASS
+ 99   43659 pairs   PASS
+100   44550 pairs   PASS
+24 constructions, 573363 cell pairs, 5 negative controls passed

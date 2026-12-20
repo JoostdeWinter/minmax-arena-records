@@ -1,0 +1,25 @@
+L028.json  side 9.76776695   3402 cell pairs, 155 tested exactly  below Friedman  PASS
+L029.json  side 9.91421356   3654 cell pairs, 167 tested exactly  below Friedman  PASS
+L035.json  side 10.82842712   5355 cell pairs, 262 tested exactly  below Friedman  PASS
+L043.json  side 11.91421356   8127 cell pairs, 280 tested exactly  below Friedman  PASS
+L051.json  side 12.91421356  11475 cell pairs, 354 tested exactly  9 cells above k^2  PASS
+L057.json  side 13.62132034  14364 cell pairs, 431 tested exactly  2 cells above k^2  PASS
+L058.json  side 13.82842712  14877 cell pairs, 471 tested exactly  5 cells above k^2  PASS
+L059.json  side 13.91421356  15399 cell pairs, 417 tested exactly  8 cells above k^2  PASS
+L066.json  side 14.62132034  19305 cell pairs, 502 tested exactly  2 cells above k^2  PASS
+L067.json  side 14.82842712  19899 cell pairs, 546 tested exactly  5 cells above k^2  PASS
+L068.json  side 14.84924240  20502 cell pairs, 561 tested exactly  8 cells above k^2  PASS
+L069.json  side 14.92462120  21114 cell pairs, 496 tested exactly  11 cells above k^2  PASS
+L076.json  side 15.74264069  25650 cell pairs, 694 tested exactly  3 cells above k^2  PASS
+L077.json  side 15.77817459  26334 cell pairs, 676 tested exactly  6 cells above k^2  PASS
+L078.json  side 15.91421356  27027 cell pairs, 567 tested exactly  9 cells above k^2  PASS
+L079.json  side 15.99264069  27729 cell pairs, 536 tested exactly  12 cells above k^2  PASS
+L086.json  side 16.62132034  32895 cell pairs, 672 tested exactly  2 cells above k^2  PASS
+L087.json  side 16.82842712  33669 cell pairs, 711 tested exactly  5 cells above k^2  PASS
+L088.json  side 16.82842712  34452 cell pairs, 670 tested exactly  8 cells above k^2  PASS
+L089.json  side 16.91421356  35244 cell pairs, 658 tested exactly  11 cells above k^2  PASS
+L097.json  side 17.62132034  41904 cell pairs, 761 tested exactly  2 cells above k^2  PASS
+L098.json  side 17.74264069  42777 cell pairs, 876 tested exactly  5 cells above k^2  PASS
+L099.json  side 17.82842712  43659 cell pairs, 827 tested exactly  8 cells above k^2  PASS
+L100.json  side 17.91421356  44550 cell pairs, 747 tested exactly  11 cells above k^2  PASS
+24 packings, 573363 cell pairs, all pass

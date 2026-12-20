@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="1200" viewBox="-0.08 -0.08 10.074213562 10.074213562">
+<title>29 L-trominoes in a square of side 9.914213562</title>
+<rect x="-0.08" y="-0.08" width="10.074213562" height="10.074213562" fill="white"/>
+<polygon id="piece-1" points="0.000000,9.914214 2.000000,9.914214 2.000000,8.914214 1.000000,8.914214 1.000000,7.914214 0.000000,7.914214" fill="#89cac1" stroke="#19393d" stroke-width="0.021321" stroke-linejoin="round"/>
+<polygon id="piece-2" points="0.000000,5.914214 -0.000000,7.914214 1.000000,7.914214 1.000000,6.914214 2.000000,6.914214 2.000000,5.914214" fill="#b7dfd8" stroke="#19393d" stroke-width="0.021321" stroke-linejoin="round"/>
+<polygon id="piece-3" points="1.000000,6.914214 1.000000,8.914214 2.000000,8.914214 2.000000,7.914214 3.000000,7.914214 3.000000,6.914214" fill="#a1d5ce" stroke="#19393d" stroke-width="0.021321" stroke-linejoin="round"/>
+<polygon id="piece-4" points="2.000000,7.914214 2.000000,9.914214 3.000000,9.914214 3.000000,8.914214 4.000000,8.914214 4.000000,7.914214" fill="#89cac1" stroke="#19393d" stroke-width="0.021321" stroke-linejoin="round"/>
+<polygon id="piece-5" points="5.000000,9.914214 5.000000,7.914214 4.000000,7.914214 4.000000,8.914214 3.000000,8.914214 3.000000,9.914214" fill="#b7dfd8" stroke="#19393d" stroke-width="0.021321" stroke-linejoin="round"/>
+<polygon id="piece-6" points="0.000000,3.914214 -0.000000,5.914214 1.000000,5.914214 1.000000,4.914214 2.000000,4.914214 2.000000,3.914214" fill="#a1d5ce" stroke="#19393d" stroke-width="0.021321" stroke-linejoin="round"/>
+<polygon id="piece-7" points="5.000000,9.914214 7.000000,9.914214 7.000000,8.914214 6.000000,8.914214 6.000000,7.914214 5.000000,7.914214" fill="#89cac1" stroke="#19393d" stroke-width="0.021321" stroke-linejoin="round"/>
+<polygon id="piece-8" points="0.000000,3.914214 2.000000,3.914214 2.000000,2.914214 1.000000,2.914214 1.000000,1.914214 0.000000,1.914214" fill="#b7dfd8" stroke="#19393d" stroke-width="0.021321" stroke-linejoin="round"/>
+<polygon id="piece-9" points="3.000000,5.914214 3.000000,3.914214 2.000000,3.914214 2.000000,4.914214 1.000000,4.914214 1.000000,5.914214" fill="#a1d5ce" stroke="#19393d" stroke-width="0.021321" stroke-linejoin="round"/>
+<polygon id="piece-10" points="4.000000,6.914214 4.000000,4.914214 3.000000,4.914214 3.000000,5.914214 2.000000,5.914214 2.000000,6.914214" fill="#89cac1" stroke="#19393d" stroke-width="0.021321" stroke-linejoin="round"/>
+<polygon id="piece-11" points="5.000000,7.914214 5.000000,5.914214 4.000000,5.914214 4.000000,6.914214 3.000000,6.914214 3.000000,7.914214" fill="#b7dfd8" stroke="#19393d" stroke-width="0.021321" stroke-linejoin="round"/>
+<polygon id="piece-12" points="9.914214,2.000000 9.914214,0.000000 8.914214,0.000000 8.914214,1.000000 7.914214,1.000000 7.914214,2.000000" fill="#a1d5ce" stroke="#19393d" stroke-width="0.021321" stroke-linejoin="round"/>
+<polygon id="piece-13" points="9.914214,2.000000 7.914214,2.000000 7.914214,3.000000 8.914214,3.000000 8.914214,4.000000 9.914214,4.000000" fill="#89cac1" stroke="#19393d" stroke-width="0.021321" stroke-linejoin="round"/>
+<polygon id="piece-14" points="6.914214,-0.000000 6.914214,2.000000 7.914214,2.000000 7.914214,1.000000 8.914214,1.000000 8.914214,0.000000" fill="#b7dfd8" stroke="#19393d" stroke-width="0.021321" stroke-linejoin="round"/>
+<polygon id="piece-15" points="6.914214,0.000000 4.914214,-0.000000 4.914214,1.000000 5.914214,1.000000 5.914214,2.000000 6.914214,2.000000" fill="#a1d5ce" stroke="#19393d" stroke-width="0.021321" stroke-linejoin="round"/>
+<polygon id="piece-16" points="9.914214,6.000000 9.914214,4.000000 8.914214,4.000000 8.914214,5.000000 7.914214,5.000000 7.914214,6.000000" fill="#89cac1" stroke="#19393d" stroke-width="0.021321" stroke-linejoin="round"/>
+<polygon id="piece-17" points="8.914214,5.000000 8.914214,3.000000 7.914214,3.000000 7.914214,4.000000 6.914214,4.000000 6.914214,5.000000" fill="#b7dfd8" stroke="#19393d" stroke-width="0.021321" stroke-linejoin="round"/>
+<polygon id="piece-18" points="7.914214,4.000000 7.914214,2.000000 6.914214,2.000000 6.914214,3.000000 5.914214,3.000000 5.914214,4.000000" fill="#a1d5ce" stroke="#19393d" stroke-width="0.021321" stroke-linejoin="round"/>
+<polygon id="piece-19" points="4.914214,3.000000 6.914214,3.000000 6.914214,2.000000 5.914214,2.000000 5.914214,1.000000 4.914214,1.000000" fill="#89cac1" stroke="#19393d" stroke-width="0.021321" stroke-linejoin="round"/>
+<polygon id="piece-20" points="4.914214,0.000000 2.914214,-0.000000 2.914214,1.000000 3.914214,1.000000 3.914214,2.000000 4.914214,2.000000" fill="#b7dfd8" stroke="#19393d" stroke-width="0.021321" stroke-linejoin="round"/>
+<polygon id="piece-21" points="9.914214,6.000000 7.914214,6.000000 7.914214,7.000000 8.914214,7.000000 8.914214,8.000000 9.914214,8.000000" fill="#a1d5ce" stroke="#19393d" stroke-width="0.021321" stroke-linejoin="round"/>
+<polygon id="piece-22" points="1.414214,2.121320 2.828427,0.707107 2.121320,0.000000 1.414214,0.707107 0.707107,0.000000 0.000000,0.707107" fill="#fbc580" stroke="#19393d" stroke-width="0.021321" stroke-linejoin="round"/>
+<polygon id="piece-23" points="4.846194,2.931981 3.431981,1.517767 2.724874,2.224874 3.431981,2.931981 2.724874,3.639087 3.431981,4.346194" fill="#f5a651" stroke="#19393d" stroke-width="0.021321" stroke-linejoin="round"/>
+<polygon id="piece-24" points="1.310660,2.224874 2.724874,3.639087 3.431981,2.931981 2.724874,2.224874 3.431981,1.517767 2.724874,0.810660" fill="#fbc580" stroke="#19393d" stroke-width="0.021321" stroke-linejoin="round"/>
+<polygon id="piece-25" points="6.967514,5.053301 5.553301,3.639087 4.846194,4.346194 5.553301,5.053301 4.846194,5.760408 5.553301,6.467514" fill="#f5a651" stroke="#19393d" stroke-width="0.021321" stroke-linejoin="round"/>
+<polygon id="piece-26" points="3.431981,4.346194 4.846194,5.760408 5.553301,5.053301 4.846194,4.346194 5.553301,3.639087 4.846194,2.931981" fill="#fbc580" stroke="#19393d" stroke-width="0.021321" stroke-linejoin="round"/>
+<polygon id="piece-27" points="8.588835,7.674621 7.174621,6.260408 6.467514,6.967514 7.174621,7.674621 6.467514,8.381728 7.174621,9.088835" fill="#f5a651" stroke="#19393d" stroke-width="0.021321" stroke-linejoin="round"/>
+<polygon id="piece-28" points="5.053301,6.967514 6.467514,8.381728 7.174621,7.674621 6.467514,6.967514 7.174621,6.260408 6.467514,5.553301" fill="#fbc580" stroke="#19393d" stroke-width="0.021321" stroke-linejoin="round"/>
+<polygon id="piece-29" points="8.470563,7.792893 7.056349,9.207107 7.763456,9.914214 8.470563,9.207107 9.177670,9.914214 9.884776,9.207107" fill="#f5a651" stroke="#19393d" stroke-width="0.021321" stroke-linejoin="round"/>
+<rect width="9.914213562" height="9.914213562" fill="none" stroke="#132f32" stroke-width="0.042642"/>
+</svg>
