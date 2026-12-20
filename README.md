@@ -8,7 +8,7 @@ on Erich Friedman's Packing Center, with full coordinates.
 - `friedman/credited/` holds the entries credited to me on the Packing Center itself, with checked coordinates.
   See `friedman/credited/README.md`.
 - `no-four-on-a-circle/` holds my Arena records for the no-four-on-a-circle problem that beat the published lower bounds
-  of Ghosal et al. (2026) and IRSI, for the grids of size 20, 22, 25, 27, 28 and 29. See `no-four-on-a-circle/README.md`.
+  of Ghosal et al. (2026) and IRSI, for the grids of size 20, 22, 25, 27, 28, 29 and 30. See `no-four-on-a-circle/README.md`.
 - `l-trominoes-in-square/` holds exact packings of 28 and 43 L-trominoes in a square that are smaller than the values on
   Friedman's Packing Center. The one for 28 is also my Arena record. See `l-trominoes-in-square/README.md`.
 

@@ -1,8 +1,9 @@
 PASS  n=20  38 -> 39     82,251 quadruples
 PASS  n=22  42 -> 43    123,410 quadruples
 PASS  n=25  48 -> 49    211,876 quadruples
-PASS  n=27  51 -> 52    270,725 quadruples
+PASS  n=27  51 -> 53    292,825 quadruples
 PASS  n=28  52 -> 54    316,251 quadruples
-PASS  n=29  54 -> 55    341,055 quadruples
-Verified 6 grids and 1,345,568 quadruples. No violations.
+PASS  n=29  54 -> 56    367,290 quadruples
+PASS  n=30  56 -> 57    395,010 quadruples
+Verified 7 grids and 1,788,913 quadruples. No violations.
 PASS  p104-n20-second-layout.json  39 points  82,251 quadruples
