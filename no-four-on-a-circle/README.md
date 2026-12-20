@@ -1,0 +1,71 @@
+# No four on a circle: 39, 43, 54 and 55 points on the grids of size 20, 22, 28 and 29
+
+Let f(n) be the largest number of points of the n × n integer grid with at most three points on any circle or straight line.
+The four point sets in this folder raise the published lower bounds for n = 20, 22, 28 and 29.
+
+| Grid | Published | Here | Sets of four points checked | Arena record | Grid |
+|---|---:|---:|---:|---|---|
+| 20 × 20 | 38 | **39** | 82,251 | [p104-n20-v1](https://minmaxarena.com/en/problems/no-four-on-a-circle/p104-n20-v1) | [p104-n20-v1.json](p104-n20-v1.json) |
+| 22 × 22 | 42 | **43** | 123,410 | [p104-n22-v1](https://minmaxarena.com/en/problems/no-four-on-a-circle/p104-n22-v1) | [p104-n22-v1.json](p104-n22-v1.json) |
+| 28 × 28 | 52 | **54** | 316,251 | [p104-n28-v1](https://minmaxarena.com/en/problems/no-four-on-a-circle/p104-n28-v1) | [p104-n28-v1.json](p104-n28-v1.json) |
+| 29 × 29 | 54 | **55** | 341,055 | [p104-n29-v1](https://minmaxarena.com/en/problems/no-four-on-a-circle/p104-n29-v1) | [p104-n29-v1.json](p104-n29-v1.json) |
+
+The published values are the row for circles and lines in Appendix B of A. Ghosal, R. Goenka, A. Grebennikov, P. Keevash,
+M. Kwan and H. T. Pham, [No-(k+1)-in-line problem for k ≥ 3](https://arxiv.org/abs/2607.05255) (July 2026), where they were
+found with AlphaEvolve. The [records page of the Institute for Recursive Self Improvement](https://irsi.ai/records.html#circle)
+gives improvements for n = 19, 23–27 and 30. MinMax Arena uses both sources as its reference and marks the four records
+as ahead of the best known value.
+
+These are lower bounds. The paper recalls Thiele's upper bound f(n) ≤ ⌊(5n − 3)/2⌋, which is 48 for n = 20, so the exact
+values are open.
+
+## Pictures
+
+<p>
+<img src="p104-n20-v1.png" width="380" alt="39 points on the 20 × 20 grid">
+<img src="p104-n22-v1.png" width="380" alt="43 points on the 22 × 22 grid">
+</p>
+<p>
+<img src="p104-n28-v1.png" width="380" alt="54 points on the 28 × 28 grid">
+<img src="p104-n29-v1.png" width="380" alt="55 points on the 29 × 29 grid">
+</p>
+
+In each set, a half-turn maps the blue points onto the orange points. For n = 20 and n = 22 one further point has no partner.
+For n = 29 the further point is the centre of the half-turn. The x-axis runs to the right and the y-axis runs downward,
+starting from (0, 0) at the top left.
+
+A second set of 39 points for n = 20 is in [p104-n20-second-layout.json](p104-n20-second-layout.json)
+([picture](p104-n20-second-layout.png)).
+
+## Two consequences for small grids
+
+- f(n) ≥ 2n − 1 for every n from 1 to 23.
+- f(n) ≥ 2n − 3 for every n from 1 to 29.
+
+For the first statement, n = 20 and 22 come from this folder, n = 19 and 23 from the IRSI page, and the other sizes from
+Appendix B of the paper. For the second statement, n = 24–27 follow from the IRSI page and n = 28 and 29 from this folder.
+The [MinMax Arena data export](https://minmaxarena.com/data/no-four-on-a-circle.json) holds a grid for every n from 11 to 50.
+
+## Check
+
+`python3 verify.py` tests every set of four points in each grid. It needs Python 3.8 or later and no packages.
+Each point (x, y) is lifted to (x, y, x² + y²). Four points lie on one circle or one line exactly when their lifted points
+lie in one plane, and an integer determinant decides that. The smallest absolute determinant is 2 in each grid.
+The output is stored in [verification.txt](verification.txt).
+
+## Files
+
+- `p104-n20-v1.json`, `p104-n22-v1.json`, `p104-n28-v1.json`, `p104-n29-v1.json`: the grids as submitted to MinMax Arena.
+  Each file has n rows of n digits, and a 1 marks a selected point.
+- `p104-n20-second-layout.json`: the second set of 39 points for n = 20.
+- `p104-*.png`: a picture of each grid.
+- [P104-Constructions.pdf](P104-Constructions.pdf): the coordinates in compact form, with the same check. It refers to an
+  archive with grids for all sizes up to 30. For the sizes outside this folder, see the sources above.
+- `index.csv`: the table above in machine-readable form, with the time each record was set.
+- `verify.py` and `verification.txt`: the checker and its output.
+
+## Method and credit
+
+The search moved pairs of points related by a half-turn, and sometimes left one point without a partner. It kept running
+counts of conflicts, used a short tabu list and restarted from different grids. The search and the checker were produced
+with GPT-6.3 Astra (OpenAI) under the direction of Joost de Winter. The records were set on MinMax Arena on 20 December 2026.

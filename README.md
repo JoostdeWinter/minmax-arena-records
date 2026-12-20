@@ -7,6 +7,8 @@ on Erich Friedman's Packing Center, with full coordinates.
 - `friedman/` holds my Arena records that beat Erich Friedman's Packing Center. See `friedman/README.md`.
 - `friedman/credited/` holds the entries credited to me on the Packing Center itself, with checked coordinates.
   See `friedman/credited/README.md`.
+- `no-four-on-a-circle/` holds my Arena records for the no-four-on-a-circle problem that beat the published lower bounds
+  of Ghosal et al. (2026), for the grids of size 20, 22, 28 and 29. See `no-four-on-a-circle/README.md`.
 
 ## Credit
 
@@ -25,6 +27,7 @@ These folders list packings to which I made a real contribution. The rule is app
 - `python3 backup_packomania.py` rebuilds `packomania/` from the live Arena data and the live Packomania tables.
 - `python3 backup_friedman.py` rebuilds `friedman/` from the live Arena data.
 - `credits.py` holds the credit check used by both.
+- `no-four-on-a-circle/` is a fixed folder with its own checker, `python3 no-four-on-a-circle/verify.py`.
 
 ## Licence
 
