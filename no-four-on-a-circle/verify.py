@@ -41,12 +41,16 @@ def main():
         n = int(row["n"])
         answer = json.loads((ROOT / row["file"]).read_text(encoding="utf-8"))
         points, checks = verify(answer, n)
-        published = int(row["published"])
-        if (points != int(row["points"]) or points <= published
-                or points - published != int(row["gain"]) or checks != int(row["quadruples"])):
+        if points != int(row["points"]) or checks != int(row["quadruples"]):
             raise ValueError(f"Mismatch with index.csv for {row['file']}")
         total += checks
-        print(f"PASS  n={n:2d}  {published} -> {points}  {checks:>9,} quadruples")
+        if row["published"]:
+            published = int(row["published"])
+            if points <= published or points - published != int(row["gain"]):
+                raise ValueError(f"Mismatch with index.csv for {row['file']}")
+            print(f"PASS  n={n:2d}  {published} -> {points}  {checks:>9,} quadruples")
+        else:
+            print(f"PASS  n={n:2d}  no published value, {points} points  {checks:>9,} quadruples")
     print(f"Verified {len(table)} grids and {total:,} quadruples. No violations.")
     second = json.loads((ROOT / "p104-n20-second-layout.json").read_text(encoding="utf-8"))
     points, checks = verify(second, 20)

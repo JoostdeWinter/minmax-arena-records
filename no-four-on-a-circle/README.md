@@ -23,6 +23,15 @@ known value.
 These are lower bounds. The paper recalls Thiele's upper bound f(n) ≤ ⌊(5n − 3)/2⌋, which is 48 for n = 20, so the exact
 values are open.
 
+## Grids of size 31 and 39
+
+No lower bound has been published for these two sizes. The two grids below are my MinMax Arena records, set on 21 December 2026.
+
+| Grid | Here | Sets of four points checked | Arena record | Grid |
+|---|---:|---:|---|---|
+| 31 × 31 | **60** | 487,635 | [p104-n31-v1](https://minmaxarena.com/en/problems/no-four-on-a-circle/p104-n31-v1) | [p104-n31-v1.json](p104-n31-v1.json) |
+| 39 × 39 | **74** | 1,150,626 | [p104-n39-v1](https://minmaxarena.com/en/problems/no-four-on-a-circle/p104-n39-v1) | [p104-n39-v1.json](p104-n39-v1.json) |
+
 ## Pictures
 
 <p>
@@ -39,6 +48,10 @@ values are open.
 </p>
 <p>
 <img src="p104-n30-v1.png" width="380" alt="57 points on the 30 × 30 grid">
+</p>
+<p>
+<img src="p104-n31-v1.png" width="380" alt="60 points on the 31 × 31 grid">
+<img src="p104-n39-v1.png" width="380" alt="74 points on the 39 × 39 grid">
 </p>
 
 In each set, a half-turn maps the blue points onto the orange points. For n = 20, 22 and 30 one further point has no partner.
@@ -67,7 +80,7 @@ other grids. The output is stored in [verification.txt](verification.txt).
 
 ## Files
 
-- `p104-n20-v1.json` to `p104-n30-v1.json`: the seven grids as submitted to MinMax Arena. Each file has n rows of n digits,
+- `p104-n20-v1.json` to `p104-n39-v1.json`: the nine grids as submitted to MinMax Arena. Each file has n rows of n digits,
   and a 1 marks a selected point.
 - `p104-n20-second-layout.json`: the second set of 39 points for n = 20.
 - `p104-*.png`: a picture of each grid.
@@ -81,4 +94,5 @@ other grids. The output is stored in [verification.txt](verification.txt).
 The search moved pairs of points related by a half-turn, and sometimes left one point unpaired or at the centre. It kept
 running counts of conflicts, used a short tabu list and restarted from different grids. The grids for n = 25, 27, 29 and 30
 were found from scratch, without a published grid as a start. The search and the checker were produced with GPT-6.3 Astra
-(OpenAI) under the direction of Joost de Winter. The records were set on MinMax Arena on 20 December 2026.
+(OpenAI) under the direction of Joost de Winter. The records for n = 20 to 30 were set on MinMax Arena on 20 December 2026,
+and those for n = 31 and 39 on 21 December 2026.
