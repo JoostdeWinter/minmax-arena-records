@@ -2,15 +2,15 @@
 
 MinMax Arena records held by Joost de Winter that are better than the value in the Packomania tables of Eckard Specht.
 
-- Arena data: snapshot of 2026-12-21T13:16:03.093Z (UTC).
-- Records: 132, recorded on the Arena between 2026-10-27 and 2026-12-21.
+- Arena data: snapshot of 2026-12-21T21:53:47.876Z (UTC).
+- Records: 157, recorded on the Arena between 2026-10-27 and 2026-12-21.
 - Written on 2026-12-21.
 
 | Family | Shape | Records | Packomania table, last update |
 |---|---|---:|---|
 | Equal circles in a 2:1 rectangle |  | 19 | [crc](https://www.packomania.com/crc_500/crc.html), 24-Jun-2013 |
 | Circles of radius 1, 2, ..., n in a square |  | 36 | [csqn](https://www.packomania.com/csqn/csqn.html), 10-Sep-2026 |
-| Circles of radius 1, 2, ..., n in a circle |  | 77 | [ccin](https://www.packomania.com/ccin/ccin.html), 10-Sep-2026 |
+| Circles of radius 1, 2, ..., n in a circle |  | 102 | [ccin](https://www.packomania.com/ccin/ccin.html), 10-Sep-2026 |
 
 ## Files
 
@@ -28,4 +28,5 @@ MinMax Arena records held by Joost de Winter that are better than the value in t
   Where this is another player, that player found the first packing better than Packomania, and my record improves on it.
 - `previous_holder` is the player who held the record before me, and `own_step_relative` is my improvement on that value.
 - A record is left out when it beats Packomania by less than 0.000001 (relative), or when another player first beat Packomania and my own step is below 0.000001: such records refine another packing.
+- `found_with` names the AI model that ran the search, where this is recorded in `found_with.json` in the folder above.
 - `python3 backup_packomania.py` in the folder above rebuilds this folder from the live data.

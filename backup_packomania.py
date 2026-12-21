@@ -61,6 +61,10 @@ def read_table(url):
     return rows, update.group(1) if update else ''
 
 
+with open(os.path.join(os.path.dirname(os.path.abspath(__file__)), 'found_with.json'), encoding='utf-8') as handle:
+    FOUND_WITH = json.load(handle)
+
+
 def main():
     problems = {p['code']: p for p in json.loads(fetch(ARENA + '/api/problems'))['problems']}
     tables = {key: read_table(url) for key, url in TABLES.items()}
@@ -110,6 +114,7 @@ def main():
             if info is None or not info['kept']:
                 excluded.append((inst['instanceId'], info))
                 continue
+            found_with = FOUND_WITH.get(f"{inst['instanceId']} {inst['scoreDisplay']}", '')
             record = {
                 'instance_id': inst['instanceId'], 'problem_code': code, 'problem': problem.get('titleEn'), 'family': family,
                 'parameters': inst.get('parameters'), 'objective': inst['objective'], 'score_label': problem.get('scoreLabelEn'),
@@ -120,6 +125,7 @@ def main():
                 'arena': {'holder': holder, 'recorded_at_utc': inst.get('recordedAt'), 'method': inst.get('method'),
                           'record_status': inst.get('recordStatus'), 'url': arena_url, 'snapshot_utc': data.get('generatedAt')},
                 'credit': info,
+                **({'found_with': found_with} if found_with else {}),
                 'answer': inst.get('answer'),
             }
             name = os.path.join(folder, inst['instanceId'] + '.json')
@@ -132,7 +138,7 @@ def main():
                 'relative_gain_percent': f'{float(relative) * 100:.5f}', 'recorded_at_utc': inst.get('recordedAt'),
                 'method': inst.get('method'), 'first_to_beat_packomania': info['first_to_beat_reference'],
                 'previous_holder': info['previous_holder'], 'own_step_relative': info['own_step_relative'],
-                'arena_url': arena_url, 'packomania_url': TABLES[table_key],
+                'found_with': found_with, 'arena_url': arena_url, 'packomania_url': TABLES[table_key],
                 'file': 'packomania/' + name.replace(os.sep, '/'),
             })
     order = {family: k for k, (_, family, _) in enumerate(FAMILIES.values())}
@@ -169,6 +175,7 @@ def main():
         '  Where this is another player, that player found the first packing better than Packomania, and my record improves on it.',
         '- `previous_holder` is the player who held the record before me, and `own_step_relative` is my improvement on that value.',
         f'- A record is left out when it beats Packomania by less than {MIN_STEP} (relative), or when another player first beat Packomania and my own step is below {MIN_STEP}: such records refine another packing.',
+        '- `found_with` names the AI model that ran the search, where this is recorded in `found_with.json` in the folder above.',
         '- `python3 backup_packomania.py` in the folder above rebuilds this folder from the live data.', '',
     ]
     with open(os.path.join(OUT, 'README.md'), 'w', encoding='utf-8') as handle:
