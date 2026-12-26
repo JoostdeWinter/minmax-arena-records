@@ -62,8 +62,6 @@ The decimals are cut off at 42 digits. The search excludes every layout with a v
 |---|---|---|---|---|---|
 | 5 | 0.535898384862245 | 1 | 4 | 5 boxes, < 1 s | 5 |
 | 7 | 0.419542091095305 | 1 | 5 | 388 boxes, < 1 s | 180 |
-| 8 | 0.378937381963011 | 2 | 7 | 9296 boxes, 2 s | 22409 |
-| 9 | 0.353553390593273 | 1 | 9 | 2381 boxes, < 1 s | 2003 |
 | 10 | 0.333333333333333 | 1 | 10 | 62 boxes, < 1 s | 307 |
 | 11 | 0.300981634791721 | 1 | 10 | too slow | 66032 |
 | 12 | 0.285363629059558 | 1 | 12 | too slow | 51811 |
@@ -197,6 +195,7 @@ Player 59.27% was first to submit proofs to MinMax Arena for the cases below (25
 - P08, n = 7 and 11
 - P09, n = 7 and 10
 - P12, n = 9 and 12–17
+- P16, n = 8 and 9
 - P30, n = 8–10
 
 ## Test
