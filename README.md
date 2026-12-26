@@ -14,7 +14,7 @@ on Erich Friedman's Packing Center, with full coordinates.
   values on Friedman's Packing Center, and 20 packings for 51 to 100 pieces, beyond the end of his table. Those for 28, 29
   and 35 match my Arena records. See `l-trominoes-in-square/README.md`.
 - `optimality-proofs/` holds computer-assisted proofs that the best known layouts of points and equal circles cannot be improved,
-  for 113 cases in fourteen families of the Arena. See `optimality-proofs/README.md`.
+  for 114 cases in fourteen families of the Arena. See `optimality-proofs/README.md`.
 
 ## Credit
 

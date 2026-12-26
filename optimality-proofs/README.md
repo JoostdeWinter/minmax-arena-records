@@ -80,6 +80,7 @@ The decimals are cut off at 42 digits. The search excludes every layout with a v
 | 13 | 0.523974202495645 | 2 | 13 | 6763 boxes, 4 s | 6046 |
 | 14 | 0.511966128287415 | 2 | 14 | 3099 boxes, 3 s | 2912 |
 | 16 | 0.460024937589419 | 1 | 16 | too slow | 85475 |
+| 17 | 0.439079946762207 | 1 | 17 | too slow | 1524530 |
 
 ### P19. Points in an L
 
