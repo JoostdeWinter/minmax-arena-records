@@ -1,0 +1,132 @@
+p08-n11 layout 1 | locked 11 contacts 28 extra 5 | unknowns after relations 2 | exact layout within 3e-70 | room 1e-01  | K 59 OK
+p08-n13 layout 1 | locked 12 contacts 25 extra 0 | unknowns after relations 25 | exact layout within 1e-70 | room 4e-03  | K 15989 OK
+p08-n14 layout 1 | locked 14 contacts 30 extra 1 | unknowns after relations 3 | exact layout within 2e-70 | room 1e-02  | K 1098 OK
+p08-n15 layout 1 | locked 14 contacts 30 extra 1 | unknowns after relations 5 | exact layout within 5e-70 | room 3e-02  | K 366 OK
+p08-n16 layout 1 | locked 15 contacts 32 extra 1 | unknowns after relations 3 | exact layout within 1e-69 | room 2e-03 | loose moved | K 4590 OK
+p08-n17 layout 1 | locked 15 contacts 31 extra 0 | unknowns after relations 31 | exact layout within 1e-70 | room 2e-03  | K 9404 OK
+p08-n7 layout 1 | locked 7 contacts 15 extra 0 | unknowns after relations 15 | exact layout within 1e-70 | room 6e-03  | K 101 OK
+p09-n10 layout 1 | locked 9 contacts 19 extra 0 | unknowns after relations 19 | exact layout within 1e-70 | room 1e-02  | K 250 OK
+p09-n11 layout 1 | locked 11 contacts 23 extra 0 | unknowns after relations 23 | exact layout within 1e-70 | room 7e-04  | K 523 OK
+p09-n12 layout 1 | locked 10 contacts 21 extra 0 | unknowns after relations 21 | exact layout within 1e-70 | room 5e-03  | K 4293 OK
+p09-n13 layout 1 | locked 12 contacts 25 extra 0 | unknowns after relations 25 | exact layout within 1e-70 | room 1e-03  | K 738 OK
+p09-n7 layout 1 | locked 6 contacts 13 extra 0 | unknowns after relations 13 | exact layout within 1e-70 | room 1e-02  | K 232 OK
+p10-n11 layout 1 | locked 11 contacts 23 extra 0 | unknowns after relations 23 | exact layout within 1e-70 | room 6e-02  | K 154 OK
+p10-n12 layout 1 | locked 12 contacts 28 extra 3 | unknowns after relations 4 | exact layout within 1e-70 | room 2e-02  | K 58 OK
+p10-n14 layout 1 | locked 14 contacts 30 extra 1 | unknowns after relations 6 | exact layout within 3e-70 | room 9e-03  | K 217 OK
+p10-n14 layout 2 | locked 10 contacts 21 extra 0 | unknowns after relations 21 | exact layout within 1e-70 | room 2e-03 | loose moved | K 309 OK
+p10-n14 value of layout 2 equals layout 1: OK, common rigid group of 10 points
+p10-n15 layout 1 | locked 15 contacts 32 extra 1 | unknowns after relations 5 | exact layout within 1e-70 | room 5e-04  | K 156 OK
+p10-n16 layout 1 | locked 16 contacts 36 extra 3 | unknowns after relations 4 | exact layout within 3e-70 | room 1e-03  | K 122 OK
+p10-n17 layout 1 | locked 17 contacts 40 extra 5 | unknowns after relations 1 | exact layout within 3e-70 | room 8e-04  | K 81 OK
+p10-n18 layout 1 | locked 8 contacts 19 extra 2 | unknowns after relations 2 | exact layout within 3e-70 | room 3e-03  | K 89 OK
+p11-n10 layout 1 | locked 9 contacts 19 extra 0 | unknowns after relations 19 | exact layout within 1e-70 | room 2e-04  | K 3361 OK
+p11-n11 layout 1 | locked 10 contacts 21 extra 0 | unknowns after relations 21 | exact layout within 1e-70 | room 4e-04  | K 1249 OK
+p11-n12 layout 1 | locked 12 contacts 25 extra 0 | unknowns after relations 25 | exact layout within 1e-70 | room 6e-03  | K 7854 OK
+p11-n7 layout 1 | locked 7 contacts 15 extra 0 | unknowns after relations 15 | exact layout within 1e-70 | room 1e-02  | K 6826 OK
+p11-n8 layout 1 | locked 5 contacts 11 extra 0 | unknowns after relations 11 | exact layout within 1e-70 | room 4e-08  | K 684 OK
+p11-n9 layout 1 | locked 9 contacts 21 extra 2 | unknowns after relations 0 | exact layout within 0e+00 | room 2e-02  | K 139 OK
+p12-n12 layout 1 | locked 12 contacts 26 extra 1 | unknowns after relations 3 | exact layout within 5e-70 | room 1e-03  | K 369 OK
+p12-n13 layout 1 | locked 13 contacts 27 extra 0 | unknowns after relations 27 | exact layout within 1e-70 | room 4e-02  | K 370 OK
+p12-n14 layout 1 | locked 14 contacts 30 extra 1 | unknowns after relations 1 | exact layout within 1e-70 | room 3e-02  | K 157 OK
+p12-n15 layout 1 | locked 15 contacts 35 extra 4 | unknowns after relations 1 | exact layout within 9e-70 | room 3e-03  | K 133 OK
+p12-n16 layout 1 | locked 16 contacts 36 extra 3 | unknowns after relations - | exact layout within 1e-45 | room 2e-02  | K 902 exact in a field of degree 8, value is a zero of [13, -420, 6062, -50708, 266777, -897776, 1878008, -2225920, 1142800] OK
+p12-n16 layout 2 | locked 16 contacts 36 extra 3 | unknowns after relations - | exact layout within 1e-45 | room 2e-02  | K 890 exact in a field of degree 8, value is a zero of [13, -420, 6062, -50708, 266777, -897776, 1878008, -2225920, 1142800] OK
+p12-n16 value of layout 2 equals layout 1: OK, zero of the same polynomial
+p12-n17 layout 1 | locked 17 contacts 41 extra 6 | unknowns after relations - | exact layout within 1e-45 | room 7e-02  | K 120 exact in a field of degree 2, value is a zero of [13, -112, 208] OK
+p12-n17 layout 2 | locked 17 contacts 41 extra 6 | unknowns after relations - | exact layout within 1e-45 | room 7e-02  | K 120 exact in a field of degree 2, value is a zero of [13, -112, 208] OK
+p12-n17 value of layout 2 equals layout 1: OK, zero of the same polynomial
+p12-n9 layout 1 | locked 8 contacts 17 extra 0 | unknowns after relations - | exact layout within 1e-45 | room 5e-03 | loose moved | K 1476 exact in a field of degree 4, value is a zero of [4, -40, 141, -218, 129] OK
+p12-n9 layout 2 | locked 9 contacts 20 extra 1 | unknowns after relations - | exact layout within 1e-45 | room 1e-01  | K 165 exact in a field of degree 4, value is a zero of [4, -40, 141, -218, 129] OK
+p12-n9 value of layout 2 equals layout 1: OK, zero of the same polynomial
+p16-n10 layout 1 | locked 10 contacts 24 extra 3 | unknowns after relations 0 | exact layout within 0e+00 | room 1e-01  | K 36 OK
+p16-n11 layout 1 | locked 10 contacts 21 extra 0 | unknowns after relations 21 | exact layout within 1e-70 | room 8e-03 | loose moved | K 1182 OK
+p16-n12 layout 1 | locked 12 contacts 25 extra 0 | unknowns after relations 25 | exact layout within 1e-70 | room 2e-02  | K 10535 OK
+p16-n14 layout 1 | locked 14 contacts 33 extra 4 | unknowns after relations 2 | exact layout within 1e-70 | room 7e-02  | K 261 OK
+p16-n15 layout 1 | locked 15 contacts 35 extra 4 | unknowns after relations 0 | exact layout within 0e+00 | room 6e-02  | K 64 OK
+p16-n5 layout 1 | locked 4 contacts 9 extra 0 | unknowns after relations 9 | exact layout within 1e-70 | room 1e-02 | loose moved | K 58 OK
+p16-n7 layout 1 | locked 5 contacts 11 extra 0 | unknowns after relations 11 | exact layout within 1e-70 | room 9e-05  | K 80 OK
+p16-n8 layout 1 | locked 7 contacts 16 extra 1 | unknowns after relations - | exact layout within 1e-45 | room 2e-02 | loose moved | K 117 exact in a field of degree 4, value is a zero of [4, 0, -28, 0, 1] OK
+p16-n8 layout 2 | locked 6 contacts 14 extra 1 | unknowns after relations - | exact layout within 1e-45 | room 2e-02 | loose moved | K 117 exact in a field of degree 4, value is a zero of [4, 0, -28, 0, 1] OK
+p16-n8 value of layout 2 equals layout 1: OK, zero of the same polynomial
+p16-n9 layout 1 | locked 9 contacts 21 extra 2 | unknowns after relations 1 | exact layout within 1e-70 | room 1e-01  | K 64 OK
+p17-n10 layout 1 | locked 10 contacts 21 extra 0 | unknowns after relations 21 | exact layout within 1e-70 | room 1e-01  | K 163 OK
+p17-n12 layout 1 | locked 12 contacts 28 extra 3 | unknowns after relations 1 | exact layout within 2e-70 | room 7e-03  | K 70 OK
+p17-n13 layout 1 | locked 13 contacts 29 extra 2 | unknowns after relations - | exact layout within 1e-45 | room 5e-02  | K 528 exact in a field of degree 8, value is a zero of [208, -1696, 6552, -14840, 20377, -16932, 8324, -2240, 256] OK
+p17-n13 layout 2 | locked 13 contacts 29 extra 2 | unknowns after relations - | exact layout within 1e-45 | room 5e-02  | K 535 exact in a field of degree 8, value is a zero of [208, -1696, 6552, -14840, 20377, -16932, 8324, -2240, 256] OK
+p17-n13 value of layout 2 equals layout 1: OK, zero of the same polynomial
+p17-n14 layout 1 | locked 14 contacts 34 extra 5 | unknowns after relations - | exact layout within 1e-45 | room 1e-01  | K 65 exact in a field of degree 2, value is a zero of [13, -30, 9] OK
+p17-n14 layout 2 | locked 14 contacts 34 extra 5 | unknowns after relations - | exact layout within 1e-45 | room 1e-01  | K 65 exact in a field of degree 2, value is a zero of [13, -30, 9] OK
+p17-n14 value of layout 2 equals layout 1: OK, zero of the same polynomial
+p17-n16 layout 1 | locked 16 contacts 35 extra 2 | unknowns after relations 3 | exact layout within 2e-70 | room 4e-02  | K 762 OK
+p17-n17 layout 1 | locked 17 contacts 35 extra 0 | unknowns after relations 35 | exact layout within 1e-70 | room 9e-03  | K 18828 OK
+p17-n9 layout 1 | locked 9 contacts 20 extra 1 | unknowns after relations 2 | exact layout within 1e-70 | room 8e-02  | K 59 OK
+p19-n10 layout 1 | locked 9 contacts 19 extra 0 | unknowns after relations 19 | exact layout within 1e-70 | room 1e-03  | K 148 OK
+p19-n11 layout 1 | locked 10 contacts 22 extra 1 | unknowns after relations 5 | exact layout within 2e-70 | room 2e-05  | K 179 OK
+p19-n12 layout 1 | locked 12 contacts 26 extra 1 | unknowns after relations 7 | exact layout within 2e-70 | room 3e-02  | K 15194 OK
+p19-n13 layout 1 | locked 13 contacts 30 extra 3 | unknowns after relations 2 | exact layout within 1e-70 | room 8e-02  | K 59 OK
+p19-n14 layout 1 | locked 13 contacts 27 extra 0 | unknowns after relations 27 | exact layout within 1e-70 | room 6e-05  | K 411 OK
+p19-n15 layout 1 | locked 15 contacts 33 extra 2 | unknowns after relations 1 | exact layout within 1e-70 | room 8e-02  | K 144 OK
+p19-n16 layout 1 | locked 13 contacts 27 extra 0 | unknowns after relations 27 | exact layout within 1e-70 | room 3e-07  | K 6083 OK
+p19-n17 layout 1 | locked 17 contacts 36 extra 1 | unknowns after relations 10 | exact layout within 3e-70 | room 9e-03  | K 2492 OK
+p19-n19 layout 1 | locked 19 contacts 42 extra 3 | unknowns after relations 9 | exact layout within 2e-70 | room 2e-03  | K 2408 OK
+p19-n20 layout 1 | locked 20 contacts 44 extra 3 | unknowns after relations 3 | exact layout within 3e-70 | room 2e-02  | K 3621 OK
+p19-n9 layout 1 | locked 8 contacts 17 extra 0 | unknowns after relations 17 | exact layout within 1e-70 | room 1e-02 | loose moved | K 220 OK
+p20-n10 layout 1 | locked 9 contacts 19 extra 0 | unknowns after relations 19 | exact layout within 1e-70 | room 2e-02  | K 342 OK
+p20-n11 layout 1 | locked 11 contacts 27 extra 4 | unknowns after relations - | exact layout within 1e-45 | room 3e-01  | K 136 exact in a field of degree 4, value is a zero of [1, 0, -4, 0, 1] OK
+p20-n11 layout 2 | locked 11 contacts 27 extra 4 | unknowns after relations - | exact layout within 1e-45 | room 1e-01  | K 79 exact in a field of degree 4, value is a zero of [1, 0, -4, 0, 1] OK
+p20-n11 layout 3 | locked 11 contacts 26 extra 3 | unknowns after relations - | exact layout within 1e-45 | room 1e-01  | K 74 exact in a field of degree 4, value is a zero of [1, 0, -4, 0, 1] OK
+p20-n11 layout 4 | locked 11 contacts 27 extra 4 | unknowns after relations - | exact layout within 1e-45 | room 1e-01  | K 139 exact in a field of degree 4, value is a zero of [1, 0, -4, 0, 1] OK
+p20-n11 layout 5 | locked 11 contacts 27 extra 4 | unknowns after relations - | exact layout within 1e-45 | room 1e-01  | K 179 exact in a field of degree 4, value is a zero of [1, 0, -4, 0, 1] OK
+p20-n11 value of layout 2 equals layout 1: OK, zero of the same polynomial
+p20-n11 value of layout 3 equals layout 1: OK, zero of the same polynomial
+p20-n11 value of layout 4 equals layout 1: OK, zero of the same polynomial
+p20-n11 value of layout 5 equals layout 1: OK, zero of the same polynomial
+p20-n12 layout 1 | locked 11 contacts 23 extra 0 | unknowns after relations 23 | exact layout within 1e-70 | room 1e-04  | K 4080 OK
+p20-n13 layout 1 | locked 12 contacts 26 extra 1 | unknowns after relations - | exact layout within 1e-45 | room 2e-02 | loose moved | K 221 exact in a field of degree 4, value is a zero of [2, -4, -2, 2, 1] OK
+p20-n13 layout 2 | locked 13 contacts 28 extra 1 | unknowns after relations - | exact layout within 1e-45 | room 2e-02  | K 470 exact in a field of degree 4, value is a zero of [2, -4, -2, 2, 1] OK
+p20-n13 layout 3 | locked 13 contacts 28 extra 1 | unknowns after relations - | exact layout within 1e-45 | room 2e-02  | K 568 exact in a field of degree 4, value is a zero of [2, -4, -2, 2, 1] OK
+p20-n13 value of layout 2 equals layout 1: OK, zero of the same polynomial
+p20-n13 value of layout 3 equals layout 1: OK, zero of the same polynomial
+p20-n14 layout 1 | locked 13 contacts 28 extra 1 | unknowns after relations 8 | exact layout within 3e-70 | room 4e-02  | K 987 OK
+p20-n7 layout 1 | locked 7 contacts 15 extra 0 | unknowns after relations 15 | exact layout within 1e-70 | room 1e-01  | K 192 OK
+p20-n8 layout 1 | locked 7 contacts 15 extra 0 | unknowns after relations - | exact layout within 1e-45 | room 2e-02  | K 137 exact in a field of degree 4, value is a zero of [-1, 1, 1] OK
+p20-n8 layout 2 | locked 6 contacts 13 extra 0 | unknowns after relations - | exact layout within 1e-45 | room 1e-02 | loose moved | K 105 exact in a field of degree 4, value is a zero of [-1, 1, 1] OK
+p20-n8 layout 3 | locked 8 contacts 17 extra 0 | unknowns after relations - | exact layout within 1e-45 | room 1e-01  | K 100 exact in a field of degree 4, value is a zero of [-1, 1, 1] OK
+p20-n8 value of layout 2 equals layout 1: OK, zero of the same polynomial
+p20-n8 value of layout 3 equals layout 1: OK, zero of the same polynomial
+p20-n9 layout 1 | locked 9 contacts 20 extra 1 | unknowns after relations 6 | exact layout within 1e-70 | room 1e-01  | K 135 OK
+p21-n10 layout 1 | locked 8 contacts 18 extra 1 | unknowns after relations 2 | exact layout within 1e-70 | room 3e-02 | loose moved | K 35 OK
+p21-n10 layout 2 | locked 4 contacts 9 extra 0 | unknowns after relations 9 | exact layout within 1e-70 | room 2e-03 | loose moved | K 35 OK
+p21-n10 value of layout 2 equals layout 1: OK, common rigid group of 4 points
+p21-n11 layout 1 | locked 7 contacts 15 extra 0 | unknowns after relations 15 | exact layout within 1e-70 | room 6e-04  | K 1196 OK
+p21-n13 layout 1 | locked 10 contacts 21 extra 0 | unknowns after relations 21 | exact layout within 1e-70 | room 3e-05  | K 225 OK
+p21-n14 layout 1 | locked 13 contacts 27 extra 0 | unknowns after relations 27 | exact layout within 1e-70 | room 3e-06  | K 545 OK
+p21-n15 layout 1 | locked 15 contacts 32 extra 1 | unknowns after relations 5 | exact layout within 3e-70 | room 6e-02  | K 195 OK
+p21-n7 layout 1 | locked 7 contacts 16 extra 1 | unknowns after relations 2 | exact layout within 1e-70 | room 1e-01  | K 31 OK
+p21-n8 layout 1 | locked 8 contacts 18 extra 1 | unknowns after relations 4 | exact layout within 2e-70 | room 2e-01  | K 223 OK
+p21-n8 layout 2 | locked 8 contacts 19 extra 2 | unknowns after relations 4 | exact layout within 2e-70 | room 2e-01  | K 223 OK
+p21-n8 value of layout 2 equals layout 1: OK, common rigid group of 7 points
+p27-n10 layout 1 | locked 10 contacts 21 extra 0 | unknowns after relations 21 | exact layout within 3e-69 | room 2e-01  | K 176 OK
+p27-n11 layout 1 | locked 11 contacts 23 extra 0 | unknowns after relations - | exact layout within 1e-45 | room 2e-01  | K 229 exact in a field of degree 12, value is a zero of [3969, 0, -31160, 0, 91504, 0, -127040, 0, 89216, 0, -30656, 0, 4096] OK
+p27-n11 layout 2 | locked 11 contacts 23 extra 0 | unknowns after relations - | exact layout within 1e-45 | room 2e-01  | K 231 exact in a field of degree 12, value is a zero of [3969, 0, -31160, 0, 91504, 0, -127040, 0, 89216, 0, -30656, 0, 4096] OK
+p27-n11 value of layout 2 equals layout 1: OK, zero of the same polynomial
+p27-n13 layout 1 | locked 13 contacts 27 extra 0 | unknowns after relations 27 | exact layout within 3e-69 | room 9e-02  | K 374 OK
+p27-n5 layout 1 | locked 5 contacts 11 extra 0 | unknowns after relations 11 | exact layout within 9e-70 | room 8e-01  | K 16 OK
+p27-n7 layout 1 | locked 7 contacts 15 extra 0 | unknowns after relations 15 | exact layout within 1e-50 | room 8e-01  | K 38 OK
+p30-n10 layout 1 | locked 9 contacts 19 extra 0 | unknowns after relations 19 | exact layout within 1e-70 | room 1e-03  | K 20720 OK
+p30-n11 layout 1 | locked 10 contacts 21 extra 0 | unknowns after relations 21 | exact layout within 1e-70 | room 2e-03  | K 2013 OK
+p30-n12 layout 1 | locked 8 contacts 17 extra 0 | unknowns after relations 17 | exact layout within 1e-70 | room 2e-04  | K 312 OK
+p30-n13 layout 1 | locked 12 contacts 25 extra 0 | unknowns after relations 25 | exact layout within 1e-70 | room 6e-03  | K 1207 OK
+p30-n14 layout 1 | locked 6 contacts 13 extra 0 | unknowns after relations 13 | exact layout within 1e-70 | room 1e-03  | K 335 OK
+p30-n8 layout 1 | locked 7 contacts 16 extra 1 | unknowns after relations 3 | exact layout within 3e-70 | room 3e-02  | K 118 OK
+p30-n9 layout 1 | locked 8 contacts 17 extra 0 | unknowns after relations 17 | exact layout within 1e-70 | room 3e-03  | K 1840 OK
+p31-n10 layout 1 | locked 10 contacts 21 extra 0 | unknowns after relations 21 | exact layout within 1e-70 | room 2e-02  | K 1296 OK
+p31-n11 layout 1 | locked 10 contacts 21 extra 0 | unknowns after relations 21 | exact layout within 1e-70 | room 2e-03  | K 1127 OK
+p31-n12 layout 1 | locked 12 contacts 29 extra 4 | unknowns after relations - | exact layout within 1e-45 | room 6e-02  | K 166 exact in a field of degree 6, value is a zero of [1, -3, 0, 1] OK
+p31-n13 layout 1 | locked 12 contacts 25 extra 0 | unknowns after relations 25 | exact layout within 1e-70 | room 2e-03  | K 3766 OK
+p31-n14 layout 1 | locked 6 contacts 13 extra 0 | unknowns after relations 13 | exact layout within 1e-70 | room 3e-06  | K 409 OK
+p31-n15 layout 1 | locked 14 contacts 29 extra 0 | unknowns after relations 29 | exact layout within 1e-70 | room 2e-03  | K 1790 OK
+p31-n6 layout 1 | locked 6 contacts 13 extra 0 | unknowns after relations 13 | exact layout within 1e-70 | room 9e-02  | K 126 OK
+p31-n8 layout 1 | locked 7 contacts 16 extra 1 | unknowns after relations 2 | exact layout within 2e-70 | room 2e-02 | loose moved | K 111 OK
+p31-n9 layout 1 | locked 8 contacts 17 extra 0 | unknowns after relations 17 | exact layout within 1e-70 | room 2e-03  | K 232 OK
+ALL OK
