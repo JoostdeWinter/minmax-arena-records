@@ -1,0 +1,31 @@
+p30-n11 layout 1 locked 10 contacts 21 extra 0 | newton 3e-49 | least room 1.6e-03 | moved loose [] | K 2013  OK
+p30-n12 layout 1 locked 8 contacts 17 extra 0 | newton 1e-49 | least room 1.9e-04 | moved loose [] | K 312  OK
+p30-n13 layout 1 locked 12 contacts 25 extra 0 | newton 8e-49 | least room 6.3e-03 | moved loose [] | K 1207  OK
+p30-n14 layout 1 locked 6 contacts 13 extra 0 | newton 1e-49 | least room 1.3e-03 | moved loose [] | K 335  OK
+p82-m5-n10 layout 1 locked 8 contacts 17 extra 0 | newton 2e-49 | least room 5.9e-03 | moved loose [] | K 413  OK
+p82-m5-n11 layout 1 locked 10 contacts 21 extra 0 | newton 4e-49 | least room 1.0e-03 | moved loose [] | K 684  OK
+p82-m5-n12 layout 1 locked 12 contacts 27 extra 2 | exact, degree 16 | K 212 OK
+p82-m5-n14 layout 1 locked 12 contacts 25 extra 0 | newton 4e-49 | least room 2.1e-03 | moved loose [] | K 8287  OK
+p82-m5-n7 layout 1 locked 6 contacts 13 extra 0 | newton 2e-49 | least room 1.1e-02 | moved loose [] | K 107  OK
+p82-m5-n8 layout 1 locked 7 contacts 15 extra 0 | newton 2e-49 | least room 4.4e-02 | moved loose [] | K 92  OK
+p82-m5-n9 layout 1 locked 8 contacts 17 extra 0 | newton 1e-49 | least room 1.2e-02 | moved loose [] | K 151  OK
+p82-m6-n10 layout 1 locked 10 contacts 21 extra 0 | newton 2e-49 | least room 4.5e-02 | moved loose [] | K 209  OK
+p82-m6-n11 layout 1 locked 11 contacts 29 extra 6 | exact, degree 2 | least room 2.2e-01 | moved loose [] | K 63  t* is a zero of [-3, 12, 4] OK
+p82-m6-n11 layout 2 locked 11 contacts 28 extra 5 | exact, degree 2 | least room 2.2e-01 | moved loose [] | K 91  t* is a zero of [-3, 12, 4] OK
+p82-m6-n11 layout 3 locked 11 contacts 27 extra 4 | exact, degree 2 | least room 2.2e-01 | moved loose [] | K 93  t* is a zero of [-3, 12, 4] OK
+p82-m6-n11 layout 4 locked 11 contacts 28 extra 5 | exact, degree 2 | least room 2.2e-01 | moved loose [] | K 85  t* is a zero of [-3, 12, 4] OK
+p82-m6-n11 layout 5 locked 10 contacts 26 extra 5 | exact, degree 2 | least room 2.7e-02 | moved loose [6] | K 65  t* is a zero of [-3, 12, 4] OK
+p82-m6-n11 layout 6 locked 11 contacts 29 extra 6 | exact, degree 2 | least room 2.2e-01 | moved loose [] | K 71  t* is a zero of [-3, 12, 4] OK
+p82-m6-n11 layout 7 locked 11 contacts 28 extra 5 | exact, degree 2 | least room 2.2e-01 | moved loose [] | K 98  t* is a zero of [-3, 12, 4] OK
+p82-m6-n11 layout 8 locked 11 contacts 28 extra 5 | exact, degree 2 | least room 2.2e-01 | moved loose [] | K 94  t* is a zero of [-3, 12, 4] OK
+p82-m6-n12 layout 1 locked 12 contacts 33 extra 8 | exact, degree 2 | least room 2.2e-01 | moved loose [] | K 43  t* is a zero of [-3, 12, 4] OK
+p82-m6-n13 layout 1 locked 13 contacts 36 extra 9 | exact, degree 2 | least room 2.2e-01 | moved loose [] | K 37  t* is a zero of [-3, 0, 64] OK
+p82-m6-n14 layout 1 locked 14 contacts 36 extra 7 | exact, degree 4 | least room 1.1e-01 | moved loose [] | K 68  t* is a zero of [441, -3528, 7392, -1344, -5312] OK
+p82-m6-n5 layout 1 locked 5 contacts 11 extra 0 | newton 2e-49 | least room 8.1e-02 | moved loose [] | K 52  OK
+p82-m6-n8 layout 1 locked 7 contacts 15 extra 0 | newton 1e-49 | least room 8.2e-02 | moved loose [] | K 132  OK
+p82-m6-n9 layout 1 locked 9 contacts 21 extra 2 | exact, degree 2 | least room 1.8e-01 | moved loose [] | K 92  t* is a zero of [-147, 840, -1004] OK
+p82-m6-n9 layout 2 locked 8 contacts 18 extra 1 | exact, degree 2 | least room 5.3e-02 | moved loose [3] | K 73  t* is a zero of [-147, 840, -1004] OK
+p82-m8-n5 layout 1 locked 5 contacts 11 extra 0 | newton 1e-49 | least room 7.1e-02 | moved loose [] | K 60  OK
+p82-m8-n6 layout 1 locked 6 contacts 13 extra 0 | newton 2e-49 | least room 4.0e-02 | moved loose [] | K 132  OK
+p82-m8-n7 layout 1 locked 7 contacts 16 extra 1 | exact, degree 8 | least room 5.3e-02 | moved loose [] | K 198  t* is a zero of [81, 0, -2160, 0, 18000, 0, -48000, 0, 33856] OK
+p82-m8-n8 layout 1 locked 7 contacts 15 extra 0 | newton 2e-49 | least room 4.2e-02 | moved loose [] | K 153  OK
