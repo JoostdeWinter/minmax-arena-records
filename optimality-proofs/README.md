@@ -198,6 +198,96 @@ Player 59.27% was first to submit proofs to MinMax Arena for the cases below (25
 - P16, n = 8 and 9
 - P30, n = 8–10
 
+## Written proofs
+
+The folder `written-proofs/` holds 24 further cases.
+
+The search works on convex polygons. The region is divided into a few cells that each hold at most one point. Every point then has a polygon of possible positions. A step cuts off a part of a polygon that is impossible: it is too close to every position of another point, it lies outside the region, or a weighted sum of the distance conditions excludes it. If no step helps, a polygon is split in two. Every branch ends in an empty polygon or inside a neighbourhood of a listed layout in which that layout is the only one.
+
+The search program (C++) writes down every step. A separate Python program of about 200 lines checks each step in whole numbers, including the division into cells, and trusts nothing from the search. The exact certificates from the earlier proofs are included for every layout: all contacts hold exactly at one value.
+
+The layouts are the record layouts on MinMax Arena, where their finders are named. Only the proofs of optimality are new here.
+
+### P12. Equal circles in a 2 by 1 rectangle
+
+| n | value | optimal layouts | locked points | steps checked |
+|---|---|---|---|---|
+| 19 | 0.157764803325351 | 1 | 19 | 190,167 |
+| 20 | 0.153116972779124 | 1 | 19 | 1,274,655 |
+
+### P16. Points in an isosceles right triangle
+
+| n | value | optimal layouts | locked points | steps checked |
+|---|---|---|---|---|
+| 16 | 0.235911123893133 | 1 | 16 | 88,678 |
+| 18 | 0.219093900704678 | 1 | 17 | 384,221 |
+| 20 | 0.206645901063645 | 1 | 18 | 865,877 |
+
+### P17. Points in a 2 by 1 rectangle
+
+| n | value | optimal layouts | locked points | steps checked |
+|---|---|---|---|---|
+| 19 | 0.408307346958629 | 1 | 18 | 1,372,537 |
+
+### P20. Points in a half disc
+
+| n | value | optimal layouts | locked points | steps checked |
+|---|---|---|---|---|
+| 16 | 0.403158257497135 | 1 | 14 | 148,651 |
+| 17 | 0.388370924543427 | 1 | 16 | 307,043 |
+
+### P27. Points in an annulus
+
+| n | value | optimal layouts | locked points | steps checked |
+|---|---|---|---|---|
+| 14 | 0.560286695031337 | 3 | 14 | 66,124 |
+| 17 | 0.518236901845693 | 1 | 15 | 122,643 |
+| 19 | 0.485163607492511 | 1 | 19 | 170,582 |
+
+If no point lies on the outer rim, the layout can be enlarged from the centre, which increases the distances. So one rim point is fixed at angle 0.
+
+The three optimal layouts for n = 14 are closed chains of 14 touching points that run once around the ring. Each has 6 contacts between two points on the rim and 8 between a rim point and a hole point, so all three have the same value.
+
+### P30. Equal circles in a quarter disc
+
+| n | value | optimal layouts | locked points | steps checked |
+|---|---|---|---|---|
+| 15 | 0.110212024387959 | 1 | 13 | 78,558 |
+| 16 | 0.107771974554386 | 1 | 16 | 84,488 |
+
+### P31. Points in a quarter disc
+
+| n | value | optimal layouts | locked points | steps checked |
+|---|---|---|---|---|
+| 16 | 0.282373811246822 | 1 | 15 | 195,935 |
+| 18 | 0.265079731193708 | 1 | 16 | 826,861 |
+
+### P82, m = 5. Equal circles in a regular pentagon
+
+| n | value | optimal layouts | locked points | steps checked |
+|---|---|---|---|---|
+| 13 | 0.207999994722317 | 1 | 12 | 7,912 |
+| 18 | 0.178473321196456 | 1 | 17 | 361,763 |
+| 19 | 0.173441904329831 | 1 | 18 | 3,663,736 |
+| 20 | 0.169279411748993 | 1 | 20 | 2,207,539 |
+
+### P82, m = 6. Equal circles in a regular hexagon
+
+| n | value | optimal layouts | locked points | steps checked |
+|---|---|---|---|---|
+| 20 | 0.176152871147279 | 1 | 19 | 3,675,949 |
+
+### P82, m = 8. Equal circles in a regular octagon
+
+| n | value | optimal layouts | locked points | steps checked |
+|---|---|---|---|---|
+| 11 | 0.239556874251460 | 1 | 11 | 46,397 |
+| 12 | 0.234100964946960 | 1 | 11 | 14,044 |
+| 13 | 0.223537235211240 | 1 | 11 | 34,048 |
+| 16 | 0.204286601357868 | 1 | 16 | 721,597 |
+
+To repeat: `g++ -O3 -march=native -o search search.cpp -lpthread`, then `python3 check.py` for all cases or `python3 check.py p30-n16` for one. All 24 take 10 to 15 minutes on two cores. `cover.cpp` finds the cells in `tiles/`. The certificates: `python3 ../exact/shapes.py p12-n19` and `python3 ../exact/certify.py p30-n16`.
+
 ## Test
 
 As a test, the list of known neighbourhoods was left out for all 114 cases. Without it a program must not report a proof, because the record layout itself remains. In 107 cases both programs stopped at a layout with the record value, apart from the size of the last box. In 6 cases one of them did, and the other reached the time limit of 25 seconds. In 1 case both reached that limit. No program reported a proof.

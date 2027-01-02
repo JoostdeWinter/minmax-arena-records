@@ -1,0 +1,29 @@
+p12-n19 layout 1 | locked 19 contacts 39 extra 0 | unknowns after relations 39 | exact layout within 1e-70 | room 2e-03  | K 209258 OK
+p12-n20 layout 1 | locked 19 contacts 39 extra 0 | unknowns after relations 39 | exact layout within 1e-70 | room 2e-03  | K 19847 OK
+p16-n16 layout 1 | locked 16 contacts 33 extra 0 | unknowns after relations 33 | exact layout within 1e-70 | room 2e-04  | K 1843 OK
+p16-n18 layout 1 | locked 17 contacts 35 extra 0 | unknowns after relations 35 | exact layout within 1e-70 | room 3e-03  | K 1788 OK
+p16-n20 layout 1 | locked 18 contacts 37 extra 0 | unknowns after relations 37 | exact layout within 1e-70 | room 1e-03  | K 250299 OK
+p17-n19 layout 1 | locked 18 contacts 37 extra 0 | unknowns after relations 37 | exact layout within 1e-70 | room 2e-03  | K 1658 OK
+p20-n16 layout 1 | locked 14 contacts 29 extra 0 | unknowns after relations 29 | exact layout within 1e-70 | room 2e-03  | K 464 OK
+p20-n17 layout 1 | locked 16 contacts 33 extra 0 | unknowns after relations 33 | exact layout within 1e-70 | room 2e-02  | K 10439 OK
+p27-n14 layout 1 | locked 14 contacts 29 extra 0 | unknowns after relations 29 | exact layout within 8e-50 | room 5e-02  | K 455 OK
+p27-n14 layout 2 | locked 14 contacts 29 extra 0 | unknowns after relations 29 | exact layout within 6e-69 | room 5e-02  | K 455 OK
+p27-n14 layout 3 | locked 14 contacts 29 extra 0 | unknowns after relations 29 | exact layout within 8e-50 | room 5e-02  | K 452 OK
+p27-n14 value of layout 2 equals layout 1: OK, same closed chain condition {'RR': 6, 'Rh': 8}
+p27-n14 value of layout 3 equals layout 1: OK, same closed chain condition {'RR': 6, 'Rh': 8}
+p27-n17 layout 1 | locked 15 contacts 31 extra 0 | unknowns after relations 31 | exact layout within 3e-50 | room 2e-03  | K 313 OK
+p27-n19 layout 1 | locked 19 contacts 39 extra 0 | unknowns after relations 39 | exact layout within 6e-69 | room 1e-02  | K 427 OK
+p31-n16 layout 1 | locked 15 contacts 31 extra 0 | unknowns after relations 31 | exact layout within 1e-70 | room 1e-03  | K 940 OK
+p31-n18 layout 1 | locked 16 contacts 33 extra 0 | unknowns after relations 33 | exact layout within 1e-70 | room 3e-03  | K 4116 OK
+ALL OK
+p30-n15 layout 1 locked 13 contacts 27 extra 0 | newton 4e-49 | least room 8.5e-04 | moved loose [] | K 778  OK
+p30-n16 layout 1 locked 16 contacts 33 extra 0 | newton 1e-48 | least room 5.2e-04 | moved loose [] | K 54009  OK
+p82-m5-n13 layout 1 locked 12 contacts 25 extra 0 | newton 4e-49 | least room 7.2e-03 | moved loose [] | K 695  OK
+p82-m5-n18 layout 1 locked 17 contacts 35 extra 0 | newton 2e-48 | least room 1.1e-03 | moved loose [] | K 3939  OK
+p82-m5-n19 layout 1 locked 18 contacts 37 extra 0 | newton 8e-49 | least room 5.4e-03 | moved loose [] | K 7958  OK
+p82-m5-n20 layout 1 locked 20 contacts 41 extra 0 | newton 7e-49 | least room 6.7e-04 | moved loose [] | K 10813  OK
+p82-m6-n20 layout 1 locked 19 contacts 39 extra 0 | newton 3e-49 | least room 2.5e-03 | moved loose [] | K 4035  OK
+p82-m8-n11 layout 1 locked 11 contacts 23 extra 0 | newton 5e-49 | least room 7.6e-03 | moved loose [] | K 619  OK
+p82-m8-n12 layout 1 locked 11 contacts 23 extra 0 | newton 5e-49 | least room 1.9e-03 | moved loose [] | K 1210  OK
+p82-m8-n13 layout 1 locked 11 contacts 23 extra 0 | newton 4e-49 | least room 9.1e-03 | moved loose [] | K 966  OK
+p82-m8-n16 layout 1 locked 16 contacts 33 extra 0 | newton 8e-49 | least room 9.9e-03 | moved loose [] | K 883  OK

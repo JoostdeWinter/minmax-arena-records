@@ -129,6 +129,17 @@ def same_value(S,A,B,v,pts):
             if len(keep)==len(Q_): break
             Q_=keep
     return None
+def chain(S,X,P,v,g):
+    """ring: if the pair contacts form one closed chain of rim and hole points that runs round once in one direction, the angles add up to
+    2 pi. The sum depends only on the number of contacts of each type and grows with the distance, so equal numbers give equal values."""
+    import math
+    X=turned(S,X,g); con,_=contacts(S,X,v,True,g); E=[(z[1],z[2]) for z in con if z[0]=='pair']; N={i:[a+b-i for a,b in E if i in (a,b)] for i in P}
+    if len(P)!=len(X) or any(len(q)!=2 for q in N.values()): return None
+    r=[(x-1)**2+(y-1)**2 for x,y in X]; t=['R' if abs(q-1)<F(1,10**40) else 'h' if abs(q-F(1,4))<F(1,10**40) else '?' for q in r]; o=[0,N[0][0]]
+    while len(o)<len(X): o.append(N[o[-1]][0]+N[o[-1]][1]-o[-2])
+    w=[math.atan2(float(y-1),float(x-1)) for x,y in X]; an=[(w[b]-w[a]+math.pi)%(2*math.pi)-math.pi for a,b in zip(o,o[1:]+o[:1])]
+    if len(set(o))<len(X) or '?' in t or min(an)*max(an)<=0 or abs(abs(sum(an))-2*math.pi)>1e-9: return None
+    return tuple(sorted(''.join(sorted(t[a]+t[b])) for a,b in zip(o,o[1:]+o[:1])))
 def in_field(ps,x0,h):
     """all contacts exactly, in the number field Q(theta); returns the polynomial with integer coefficients that v* solves"""
     from certify import Q,isolate,value
@@ -150,9 +161,10 @@ def case(iid,H,H2):
     for ci,S,X,v,pts in layouts(iid):
         gz=None
         if S['rot']:
-            for j in range(len(X)):
-                Z=turned(S,X,j); P,rho,K,br=lock(S,Z,v,pts,j); assert rho*K<=F(9,10)      # every point can be the one on the ray
-            gz=0; X=turned(S,X,0)
+            rim=[j for j,(x,y) in enumerate(X) if (x-1)**2+(y-1)**2>1-F(1,10**40)]
+            for j in rim:
+                Z=turned(S,X,j); P,rho,K,br=lock(S,Z,v,pts,j); assert rho*K<=F(9,10)      # every point on the rim can be the one at angle 0
+            gz=rim[0]; X=turned(S,X,gz)
         P,rho,K,br=lock(S,X,v,pts,gz); lk=set(P); con,gap=contacts(S,X,v,pts,gz); lo=lambda z:z[1] not in lk or (z[0]=='pair' and z[2] not in lk); mv=0
         if any(map(lo,con)):
             X=make_room(S,X,v,pts,lk,gz); mv=1; P2,rho2,K2,br=lock(S,X,v,pts,gz); assert P2==P; K=max(K,K2); con,gap=contacts(S,X,v,pts,gz)
@@ -169,6 +181,9 @@ def case(iid,H,H2):
         print(iid,'layout',ci+1,'| locked',len(P),'contacts',len(con),'extra',ex,'| unknowns after relations',M,'| exact layout within %.0e'%far,'| room %.0e'%mg,'| loose moved' if mv else '','| K %.0f'%K,st,flush=True); BAD.extend([iid]*('OPEN' in st)); lay.append((X,P,fp))
     for k in range(1,len(lay)):
         if lay[0][2] and lay[k][2]==lay[0][2]: print(iid,'value of layout',k+1,'equals layout 1: OK, zero of the same polynomial',flush=True); continue
+        if S['rot']:
+            q=[chain(S,l[0],l[1],v,next(j for j,(x,y) in enumerate(l[0]) if (x-1)**2+(y-1)**2>1-F(1,10**40))) for l in (lay[0],lay[k])]
+            if q[0] and q[0]==q[1]: print(iid,'value of layout',k+1,'equals layout 1: OK, same closed chain condition',{z:q[0].count(z) for z in set(q[0])},flush=True); continue
         q=same_value(S,lay[0],lay[k],v,pts) if not S['rot'] else None; BAD.extend([] if q else [iid]); print(iid,'value of layout',k+1,'equals layout 1:',f'OK, common rigid group of {q} points' if q else 'OPEN',flush=True)
 if __name__=='__main__':
     H=json.load(open(os.path.join(os.path.dirname(os.path.abspath(__file__)),'relations.json')))
